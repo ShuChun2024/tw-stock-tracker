@@ -1,9 +1,41 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-08T00:02:23.312893",
-  "stock_count": 11,
-  "event_count": 103,
+  "generated_at": "2026-12-08T22:04:47.884067",
+  "stock_count": 12,
+  "event_count": 106,
   "events": [
+    {
+      "stock_id": "2034",
+      "company_name": "允強",
+      "date": "2026-12-08",
+      "time": "172829",
+      "category": "其他",
+      "title": "本公司受邀請參加永豐金證券2026年第四季產業論壇",
+      "speech_date": "2026-12-08",
+      "fact_date": "2026-12-10",
+      "published_date": "1151209",
+      "clause": "第12款",
+      "description": "符合條款第四條第XX款：12\r\n事實發生日：115/12/10\r\n1.召開法人說明會之日期：115/12/10\r\n2.召開法人說明會之時間：13 時 30 分 \r\n3.召開法人說明會之地點：台北晶華酒店4樓(台北市中山北路二段39巷3號)\r\n4.法人說明會擇要訊息：受邀請參加永豐金證券2026年第四季產業論壇\r\n5.其他應敘明事項：無\r\n完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
+      "source": "TWSE",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "collected_at": "2026-12-08T21:59:52.049482"
+    },
+    {
+      "stock_id": "2834",
+      "company_name": "臺企銀",
+      "date": "2026-12-08",
+      "time": "162932",
+      "category": "重大投資/併購",
+      "title": "公告本公司115年11月份自結合併盈餘",
+      "speech_date": "2026-12-08",
+      "fact_date": "2026-12-08",
+      "published_date": "1151209",
+      "clause": "第51款",
+      "description": "1.事實發生日:115/12/08\n2.公司名稱:臺灣企銀\n3.與公司關係(請輸入本公司或子公司):本公司\n4.相互持股比例:無\n5.發生緣由:公告本公司115年11月份自結合併盈餘\n6.因應措施:無\n7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時\n  符合證券交易法施行細則第7條第9款所定對股東權益或證券價格有重大影響之事項):\n本公司115年11月份合併稅前淨利11.43億元，合併稅後淨利8.64億元。累計合併稅前\n淨利162.86億元，累計合併稅後淨利132.18億元，累計合併每股稅前盈餘1.57元，\n累計合併每股稅後盈餘1.27元，合併每股淨值15.47元。\n以上數字係本公司自行結算金額。",
+      "source": "TWSE",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "collected_at": "2026-12-08T21:59:52.048733"
+    },
     {
       "stock_id": "2883",
       "company_name": "凱基金",
@@ -291,6 +323,20 @@
       "source": "TWSE",
       "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
       "collected_at": "2026-11-27T19:34:19.634690"
+    },
+    {
+      "stock_id": "6117",
+      "company_name": "迎廣",
+      "date": "2026-11-26",
+      "time": "14:00~15:30",
+      "category": "法人說明會",
+      "title": "2026年上市公司辦理法人說明會(11月1日至11月30日)",
+      "venue": "101 1F",
+      "status": "scheduled",
+      "cancelled": false,
+      "source": "TWSE",
+      "source_event_id": "8a8216d6a0fa351b01a1808eba6e024d",
+      "source_format": ""
     },
     {
       "stock_id": "2881",
