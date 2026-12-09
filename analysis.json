@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-08 10:55:39",
+  "update_time": "2026-12-09 08:00:40",
   "stock_count": 13,
   "complete_count": 12,
   "score_complete_count": 13,
@@ -14,56 +14,56 @@
   "stocks": [
     {
       "stock_id": "2603",
-      "analysis_date": "2026-12-08",
+      "analysis_date": "2026-12-09",
       "revenue": {
-        "score": 40,
-        "latest_yoy": 96.13406373417416,
-        "trend": "連續增加",
-        "latest_revenue": 53603471000.0,
-        "latest_revenue_month": "2026-10",
-        "message": "年增率達標且營收連續增加",
+        "score": 25,
+        "latest_yoy": 83.56642387402218,
+        "trend": "未連續增加",
+        "latest_revenue": 50725244000.0,
+        "latest_revenue_month": "2026-11",
+        "message": "營收年增率為正",
         "data_available": true
       },
       "foreign_holding": {
-        "score": 15,
-        "trend": "整體增加",
-        "latest_percent": 31.94,
-        "change_periods": 0.40000000000000213,
-        "latest_date": "2026-12-07",
-        "message": "最近 4 期外資持股比例整體增加",
+        "score": 0,
+        "trend": "整體減少",
+        "latest_percent": 31.81,
+        "change_periods": -0.15000000000000213,
+        "latest_date": "2026-12-08",
+        "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
       "institutional": {
         "data_available": true,
-        "latest_date": "2026-12-07",
+        "latest_date": "2026-12-08",
         "foreign": {
-          "latest_net_shares": -775586,
-          "latest_net_lots": -775.6,
-          "net_5d_shares": 41128969,
-          "net_5d_lots": 41129.0,
-          "net_20d_shares": 104804245,
-          "net_20d_lots": 104804.2,
-          "consecutive_days": 1,
+          "latest_net_shares": -1380070,
+          "latest_net_lots": -1380.1,
+          "net_5d_shares": 22437906,
+          "net_5d_lots": 22437.9,
+          "net_20d_shares": 104043011,
+          "net_20d_lots": 104043.0,
+          "consecutive_days": 2,
           "trend": "賣超"
         },
         "trust": {
-          "latest_net_shares": 333000,
-          "latest_net_lots": 333.0,
-          "net_5d_shares": -31573000,
-          "net_5d_lots": -31573.0,
-          "net_20d_shares": -97762524,
-          "net_20d_lots": -97762.5,
-          "consecutive_days": 3,
+          "latest_net_shares": 670606,
+          "latest_net_lots": 670.6,
+          "net_5d_shares": -12481394,
+          "net_5d_lots": -12481.4,
+          "net_20d_shares": -97668918,
+          "net_20d_lots": -97668.9,
+          "consecutive_days": 4,
           "trend": "買超"
         },
         "dealer": {
-          "latest_net_shares": 290572,
-          "latest_net_lots": 290.6,
-          "net_5d_shares": 1407911,
-          "net_5d_lots": 1407.9,
-          "net_20d_shares": 4859334,
-          "net_20d_lots": 4859.3,
-          "consecutive_days": 1,
+          "latest_net_shares": 14049,
+          "latest_net_lots": 14.0,
+          "net_5d_shares": 1014656,
+          "net_5d_lots": 1014.7,
+          "net_20d_shares": 4672501,
+          "net_20d_lots": 4672.5,
+          "consecutive_days": 2,
           "trend": "買超"
         },
         "summary": "三大法人方向分歧",
@@ -72,53 +72,53 @@
       "technical": {
         "score": 29,
         "data_available": true,
-        "latest_date": "2026-12-07",
-        "latest_close": 260.0,
+        "latest_date": "2026-12-08",
+        "latest_close": 259.5,
         "ma": {
-          "ma5": 261.2,
-          "ma10": 257.3,
-          "ma20": 254.03,
-          "ma60": 250.41,
+          "ma5": 262.3,
+          "ma10": 257.55,
+          "ma20": 254.22,
+          "ma60": 250.92,
           "trend": "中期偏多",
           "score": 11
         },
         "rsi": {
-          "value": 53.39,
+          "value": 53.02,
           "signal": "中性偏強",
           "score": 6
         },
         "macd": {
-          "dif": 2.1516,
-          "dea": 0.7088,
-          "histogram": 1.4427,
+          "dif": 2.164,
+          "dea": 0.9996,
+          "histogram": 1.1644,
           "signal": "多方",
           "score": 8
         },
         "kd": {
-          "k": 76.04,
-          "d": 76.42,
+          "k": 68.06,
+          "d": 73.63,
           "signal": "中性",
           "score": 3
         },
         "volume": {
-          "today": 7670357.0,
-          "avg5": 21006829.6,
-          "ratio": 0.37,
+          "today": 7858082.0,
+          "avg5": 15812735.6,
+          "ratio": 0.5,
           "signal": "量縮",
           "score": 1
         },
         "breakout": {
           "high20": 271.0,
           "low20": 230.0,
-          "distance_to_high20_percent": -4.06,
-          "distance_to_low20_percent": 13.04,
+          "distance_to_high20_percent": -4.24,
+          "distance_to_low20_percent": 12.83,
           "signal": "20日區間內"
         },
         "breakout_strategy": {
           "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 266.5,
-          "latest_low": 258.5,
+          "latest_date": "2026-12-08",
+          "latest_high": 263.5,
+          "latest_low": 256.0,
           "status": "inactive",
           "signal": "none",
           "message": "目前未符合盤整或突破條件",
@@ -126,61 +126,61 @@
             "period": 20,
             "std_multiplier": 2.0,
             "std_method": "population",
-            "middle": 254.025,
-            "upper": 270.7805,
-            "lower": 237.2695,
-            "bandwidth": 13.192,
-            "previous_bandwidth": 13.3539,
-            "bandwidth_expanding": false
+            "middle": 254.225,
+            "upper": 271.1409,
+            "lower": 237.3091,
+            "bandwidth": 13.3078,
+            "previous_bandwidth": 13.192,
+            "bandwidth_expanding": true
           },
           "contraction": {
             "lookback": 120,
             "percentile": 20.0,
             "threshold": 10.5192,
-            "current_bandwidth": 13.192,
+            "current_bandwidth": 13.3078,
             "is_contracted": false
           },
           "sideways": {
             "observation_days": 20,
-            "range_percent": 16.1863,
+            "range_percent": 16.1401,
             "threshold_percent": 10.0,
             "is_sideways": false
           },
           "volume": {
-            "today": 7670357.0,
-            "previous_avg20": 19794896.9,
-            "ratio": 0.3875,
+            "today": 7858082.0,
+            "previous_avg20": 19669107.4,
+            "ratio": 0.3995,
             "required_multiple": 1.5,
             "qualified": false
           },
           "candle": {
-            "open": 266.5,
-            "close": 260.0,
+            "open": 261.0,
+            "close": 259.5,
             "bullish": false
           },
           "kd_golden_cross": {
             "occurred": false,
-            "k": 76.04,
-            "d": 76.42
+            "k": 68.06,
+            "d": 73.63
           },
           "stop_condition_met": false,
           "conditions": {
             "above_upper_band": false,
             "bullish_candle": false,
             "volume_qualified": false,
-            "bandwidth_expanding": false,
+            "bandwidth_expanding": true,
             "buy_signal": false
           }
         },
         "message": "技術面偏多"
       },
       "valuation": {
-        "valuation_date": "2026-12-07",
+        "valuation_date": "2026-12-08",
         "stock_name": "長榮",
-        "close_price": 260,
-        "pe_ratio": 7.08,
+        "close_price": 259.5,
+        "pe_ratio": 7.07,
         "pb_ratio": 0.92,
-        "dividend_yield": 6.15,
+        "dividend_yield": 6.17,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -189,21 +189,21 @@
       "chip_score": 13.1,
       "chip_score_details": {
         "foreign": {
-          "score": 5.6,
+          "score": 5.56,
           "max_score": 7.0,
           "daily_signal": -1,
           "5d_signal": 1,
           "20d_signal": 1,
-          "consecutive_days": 1,
+          "consecutive_days": 2,
           "trend": "賣超"
         },
         "trust": {
-          "score": 1.47,
+          "score": 1.5,
           "max_score": 7.0,
           "daily_signal": 1,
           "5d_signal": -1,
           "20d_signal": -1,
-          "consecutive_days": 3,
+          "consecutive_days": 4,
           "trend": "買超"
         },
         "dealer": {
@@ -212,235 +212,17 @@
           "daily_signal": 1,
           "5d_signal": 1,
           "20d_signal": 1,
-          "consecutive_days": 1,
+          "consecutive_days": 2,
           "trend": "買超"
         }
       },
       "score_breakdown": {
-        "fundamental": 40.0,
+        "fundamental": 25.0,
         "chip": 13.1,
         "technical": 29.0
       },
-      "score": 82.1,
-      "status": "🟢 強勢",
-      "data_quality": {
-        "complete": true,
-        "data_complete": true,
-        "score_complete": true,
-        "missing_items": []
-      }
-    },
-    {
-      "stock_id": "6117",
-      "analysis_date": "2026-12-08",
-      "revenue": {
-        "score": 15,
-        "latest_yoy": 15.636173732722414,
-        "trend": "未連續增加",
-        "latest_revenue": 303353000.0,
-        "latest_revenue_month": "2026-10",
-        "message": "營收年增率為正",
-        "data_available": true
-      },
-      "foreign_holding": {
-        "score": 0,
-        "trend": "整體減少",
-        "latest_percent": 1.43,
-        "change_periods": -0.26,
-        "latest_date": "2026-12-07",
-        "message": "最近 4 期外資持股比例整體減少",
-        "data_available": true
-      },
-      "institutional": {
-        "data_available": true,
-        "latest_date": "2026-12-07",
-        "foreign": {
-          "latest_net_shares": -78000,
-          "latest_net_lots": -78.0,
-          "net_5d_shares": -62490,
-          "net_5d_lots": -62.5,
-          "net_20d_shares": 235363,
-          "net_20d_lots": 235.4,
-          "consecutive_days": 3,
-          "trend": "賣超"
-        },
-        "trust": {
-          "latest_net_shares": 137000,
-          "latest_net_lots": 137.0,
-          "net_5d_shares": 416000,
-          "net_5d_lots": 416.0,
-          "net_20d_shares": 416000,
-          "net_20d_lots": 416.0,
-          "consecutive_days": 3,
-          "trend": "買超"
-        },
-        "dealer": {
-          "latest_net_shares": -1000,
-          "latest_net_lots": -1.0,
-          "net_5d_shares": 0,
-          "net_5d_lots": 0.0,
-          "net_20d_shares": 8000,
-          "net_20d_lots": 8.0,
-          "consecutive_days": 1,
-          "trend": "賣超"
-        },
-        "summary": "三大法人方向分歧",
-        "message": "分析完成"
-      },
-      "technical": {
-        "score": 28,
-        "data_available": true,
-        "latest_date": "2026-12-07",
-        "latest_close": 60.2,
-        "ma": {
-          "ma5": 57.62,
-          "ma10": 54.67,
-          "ma20": 55.7,
-          "ma60": 61.14,
-          "trend": "盤整",
-          "score": 5
-        },
-        "rsi": {
-          "value": 54.75,
-          "signal": "中性偏強",
-          "score": 6
-        },
-        "macd": {
-          "dif": -1.0911,
-          "dea": -2.2774,
-          "histogram": 1.1863,
-          "signal": "多方",
-          "score": 8
-        },
-        "kd": {
-          "k": 80.01,
-          "d": 69.39,
-          "signal": "偏強",
-          "score": 5
-        },
-        "volume": {
-          "today": 548174.0,
-          "avg5": 325907.6,
-          "ratio": 1.68,
-          "signal": "明顯量增",
-          "score": 4
-        },
-        "breakout": {
-          "high20": 65.1,
-          "low20": 44.9,
-          "distance_to_high20_percent": -7.53,
-          "distance_to_low20_percent": 34.08,
-          "signal": "20日區間內"
-        },
-        "breakout_strategy": {
-          "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 62.7,
-          "latest_low": 56.5,
-          "status": "inactive",
-          "signal": "none",
-          "message": "目前未符合盤整或突破條件",
-          "bollinger": {
-            "period": 20,
-            "std_multiplier": 2.0,
-            "std_method": "population",
-            "middle": 55.6975,
-            "upper": 65.0953,
-            "lower": 46.2997,
-            "bandwidth": 33.7458,
-            "previous_bandwidth": 33.4193,
-            "bandwidth_expanding": true
-          },
-          "contraction": {
-            "lookback": 120,
-            "percentile": 20.0,
-            "threshold": 10.3941,
-            "current_bandwidth": 33.7458,
-            "is_contracted": false
-          },
-          "sideways": {
-            "observation_days": 20,
-            "range_percent": 36.3064,
-            "threshold_percent": 10.0,
-            "is_sideways": false
-          },
-          "volume": {
-            "today": 548174.0,
-            "previous_avg20": 242179.1,
-            "ratio": 2.2635,
-            "required_multiple": 1.5,
-            "qualified": true
-          },
-          "candle": {
-            "open": 60.1,
-            "close": 60.2,
-            "bullish": true
-          },
-          "kd_golden_cross": {
-            "occurred": false,
-            "k": 80.01,
-            "d": 69.39
-          },
-          "stop_condition_met": false,
-          "conditions": {
-            "above_upper_band": false,
-            "bullish_candle": true,
-            "volume_qualified": true,
-            "bandwidth_expanding": true,
-            "buy_signal": false
-          }
-        },
-        "message": "技術面偏多"
-      },
-      "valuation": {
-        "valuation_date": "2026-12-07",
-        "stock_name": "迎廣",
-        "close_price": 60.2,
-        "pe_ratio": 12.62,
-        "pb_ratio": 2.33,
-        "dividend_yield": 3.32,
-        "dividend_year": 114,
-        "financial_period": "115/3",
-        "data_available": true,
-        "message": ""
-      },
-      "chip_score": 13.8,
-      "chip_score_details": {
-        "foreign": {
-          "score": 3.08,
-          "max_score": 7.0,
-          "daily_signal": -1,
-          "5d_signal": -1,
-          "20d_signal": 1,
-          "consecutive_days": 3,
-          "trend": "賣超"
-        },
-        "trust": {
-          "score": 7.0,
-          "max_score": 7.0,
-          "daily_signal": 1,
-          "5d_signal": 1,
-          "20d_signal": 1,
-          "consecutive_days": 3,
-          "trend": "買超"
-        },
-        "dealer": {
-          "score": 3.75,
-          "max_score": 6.0,
-          "daily_signal": -1,
-          "5d_signal": 0,
-          "20d_signal": 1,
-          "consecutive_days": 1,
-          "trend": "賣超"
-        }
-      },
-      "score_breakdown": {
-        "fundamental": 15.0,
-        "chip": 13.8,
-        "technical": 28.0
-      },
-      "score": 56.8,
-      "status": "⚪ 中性",
+      "score": 67.1,
+      "status": "🟡 偏多",
       "data_quality": {
         "complete": true,
         "data_complete": true,
@@ -450,7 +232,7 @@
     },
     {
       "stock_id": "1410",
-      "analysis_date": "2026-12-08",
+      "analysis_date": "2026-12-09",
       "revenue": {
         "score": 40,
         "latest_yoy": 31.793566554749276,
@@ -461,26 +243,26 @@
         "data_available": true
       },
       "foreign_holding": {
-        "score": 0,
-        "trend": "整體減少",
-        "latest_percent": 19.09,
-        "change_periods": -0.010000000000001563,
-        "latest_date": "2026-12-07",
-        "message": "最近 4 期外資持股比例整體減少",
+        "score": 15,
+        "trend": "整體增加",
+        "latest_percent": 19.24,
+        "change_periods": 0.11999999999999744,
+        "latest_date": "2026-12-08",
+        "message": "最近 4 期外資持股比例整體增加",
         "data_available": true
       },
       "institutional": {
         "data_available": true,
-        "latest_date": "2026-12-07",
+        "latest_date": "2026-12-08",
         "foreign": {
-          "latest_net_shares": -16000,
-          "latest_net_lots": -16.0,
-          "net_5d_shares": -30000,
-          "net_5d_lots": -30.0,
-          "net_20d_shares": -41687,
-          "net_20d_lots": -41.7,
-          "consecutive_days": 2,
-          "trend": "賣超"
+          "latest_net_shares": 92000,
+          "latest_net_lots": 92.0,
+          "net_5d_shares": 70000,
+          "net_5d_lots": 70.0,
+          "net_20d_shares": 39313,
+          "net_20d_lots": 39.3,
+          "consecutive_days": 1,
+          "trend": "買超"
         },
         "trust": {
           "latest_net_shares": 0,
@@ -497,8 +279,8 @@
           "latest_net_lots": 0.0,
           "net_5d_shares": -2000,
           "net_5d_lots": -2.0,
-          "net_20d_shares": -7000,
-          "net_20d_lots": -7.0,
+          "net_20d_shares": 2000,
+          "net_20d_lots": 2.0,
           "consecutive_days": 0,
           "trend": "持平"
         },
@@ -506,54 +288,54 @@
         "message": "分析完成"
       },
       "technical": {
-        "score": 11,
+        "score": 10,
         "data_available": true,
-        "latest_date": "2026-12-07",
-        "latest_close": 22.4,
+        "latest_date": "2026-12-08",
+        "latest_close": 22.45,
         "ma": {
-          "ma5": 23.16,
-          "ma10": 23.39,
-          "ma20": 24.21,
-          "ma60": 24.18,
-          "trend": "盤整",
-          "score": 5
+          "ma5": 22.93,
+          "ma10": 23.16,
+          "ma20": 24.06,
+          "ma60": 24.14,
+          "trend": "中期偏弱",
+          "score": 2
         },
         "rsi": {
-          "value": 38.01,
+          "value": 38.49,
           "signal": "偏弱",
           "score": 2
         },
         "macd": {
-          "dif": -0.4374,
-          "dea": -0.2646,
-          "histogram": -0.1728,
+          "dif": -0.4872,
+          "dea": -0.3091,
+          "histogram": -0.178,
           "signal": "空方",
           "score": 1
         },
         "kd": {
-          "k": 19.36,
-          "d": 27.18,
+          "k": 13.66,
+          "d": 22.67,
           "signal": "偏弱",
           "score": 1
         },
         "volume": {
-          "today": 40177.0,
-          "avg5": 47575.4,
-          "ratio": 0.84,
-          "signal": "量能正常",
-          "score": 2
+          "today": 184239.0,
+          "avg5": 74785.2,
+          "ratio": 2.46,
+          "signal": "明顯量增",
+          "score": 4
         },
         "breakout": {
           "high20": 27.5,
           "low20": 22.2,
-          "distance_to_high20_percent": -18.55,
-          "distance_to_low20_percent": 0.9,
+          "distance_to_high20_percent": -18.36,
+          "distance_to_low20_percent": 1.13,
           "signal": "接近20日低點"
         },
         "breakout_strategy": {
           "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 22.85,
+          "latest_date": "2026-12-08",
+          "latest_high": 23.4,
           "latest_low": 22.4,
           "status": "inactive",
           "signal": "none",
@@ -562,48 +344,48 @@
             "period": 20,
             "std_multiplier": 2.0,
             "std_method": "population",
-            "middle": 24.2075,
-            "upper": 26.6146,
-            "lower": 21.8004,
-            "bandwidth": 19.8875,
-            "previous_bandwidth": 19.0394,
+            "middle": 24.06,
+            "upper": 26.5178,
+            "lower": 21.6022,
+            "bandwidth": 20.4303,
+            "previous_bandwidth": 19.8875,
             "bandwidth_expanding": true
           },
           "contraction": {
             "lookback": 120,
             "percentile": 20.0,
             "threshold": 5.2461,
-            "current_bandwidth": 19.8875,
+            "current_bandwidth": 20.4303,
             "is_contracted": false
           },
           "sideways": {
             "observation_days": 20,
-            "range_percent": 21.7547,
+            "range_percent": 21.894,
             "threshold_percent": 10.0,
             "is_sideways": false
           },
           "volume": {
-            "today": 40177.0,
-            "previous_avg20": 86768.1,
-            "ratio": 0.463,
+            "today": 184239.0,
+            "previous_avg20": 82830.25,
+            "ratio": 2.2243,
             "required_multiple": 1.5,
-            "qualified": false
+            "qualified": true
           },
           "candle": {
-            "open": 22.8,
-            "close": 22.4,
+            "open": 22.5,
+            "close": 22.45,
             "bullish": false
           },
           "kd_golden_cross": {
             "occurred": false,
-            "k": 19.36,
-            "d": 27.18
+            "k": 13.66,
+            "d": 22.67
           },
           "stop_condition_met": true,
           "conditions": {
             "above_upper_band": false,
             "bullish_candle": false,
-            "volume_qualified": false,
+            "volume_qualified": true,
             "bandwidth_expanding": true,
             "buy_signal": false
           }
@@ -611,10 +393,10 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-07",
+        "valuation_date": "2026-12-08",
         "stock_name": "南染",
-        "close_price": 22.4,
-        "pe_ratio": 58.95,
+        "close_price": 22.45,
+        "pe_ratio": 59.08,
         "pb_ratio": 1.32,
         "dividend_yield": 0.89,
         "dividend_year": 114,
@@ -622,16 +404,16 @@
         "data_available": true,
         "message": ""
       },
-      "chip_score": 4.1,
+      "chip_score": 13.8,
       "chip_score_details": {
         "foreign": {
-          "score": 0.0,
+          "score": 7.0,
           "max_score": 7.0,
-          "daily_signal": -1,
-          "5d_signal": -1,
-          "20d_signal": -1,
-          "consecutive_days": 2,
-          "trend": "賣超"
+          "daily_signal": 1,
+          "5d_signal": 1,
+          "20d_signal": 1,
+          "consecutive_days": 1,
+          "trend": "買超"
         },
         "trust": {
           "score": 3.5,
@@ -643,21 +425,457 @@
           "trend": "持平"
         },
         "dealer": {
-          "score": 0.6,
+          "score": 3.3,
           "max_score": 6.0,
           "daily_signal": 0,
           "5d_signal": -1,
-          "20d_signal": -1,
+          "20d_signal": 1,
           "consecutive_days": 0,
           "trend": "持平"
         }
       },
       "score_breakdown": {
         "fundamental": 40.0,
-        "chip": 4.1,
-        "technical": 11.0
+        "chip": 13.8,
+        "technical": 10.0
       },
-      "score": 55.1,
+      "score": 63.8,
+      "status": "⚪ 中性",
+      "data_quality": {
+        "complete": true,
+        "data_complete": true,
+        "score_complete": true,
+        "missing_items": []
+      }
+    },
+    {
+      "stock_id": "6117",
+      "analysis_date": "2026-12-09",
+      "revenue": {
+        "score": 15,
+        "latest_yoy": 15.636173732722414,
+        "trend": "未連續增加",
+        "latest_revenue": 303353000.0,
+        "latest_revenue_month": "2026-10",
+        "message": "營收年增率為正",
+        "data_available": true
+      },
+      "foreign_holding": {
+        "score": 0,
+        "trend": "整體減少",
+        "latest_percent": 1.32,
+        "change_periods": -0.30000000000000004,
+        "latest_date": "2026-12-08",
+        "message": "最近 4 期外資持股比例整體減少",
+        "data_available": true
+      },
+      "institutional": {
+        "data_available": true,
+        "latest_date": "2026-12-08",
+        "foreign": {
+          "latest_net_shares": -85000,
+          "latest_net_lots": -85.0,
+          "net_5d_shares": -195970,
+          "net_5d_lots": -196.0,
+          "net_20d_shares": 182363,
+          "net_20d_lots": 182.4,
+          "consecutive_days": 4,
+          "trend": "賣超"
+        },
+        "trust": {
+          "latest_net_shares": 138000,
+          "latest_net_lots": 138.0,
+          "net_5d_shares": 554000,
+          "net_5d_lots": 554.0,
+          "net_20d_shares": 554000,
+          "net_20d_lots": 554.0,
+          "consecutive_days": 4,
+          "trend": "買超"
+        },
+        "dealer": {
+          "latest_net_shares": 0,
+          "latest_net_lots": 0.0,
+          "net_5d_shares": -2000,
+          "net_5d_lots": -2.0,
+          "net_20d_shares": 1000,
+          "net_20d_lots": 1.0,
+          "consecutive_days": 0,
+          "trend": "持平"
+        },
+        "summary": "三大法人方向分歧",
+        "message": "分析完成"
+      },
+      "technical": {
+        "score": 30,
+        "data_available": true,
+        "latest_date": "2026-12-08",
+        "latest_close": 61.2,
+        "ma": {
+          "ma5": 58.7,
+          "ma10": 55.48,
+          "ma20": 55.75,
+          "ma60": 61.12,
+          "trend": "站上60日線",
+          "score": 8
+        },
+        "rsi": {
+          "value": 56.21,
+          "signal": "中性偏強",
+          "score": 6
+        },
+        "macd": {
+          "dif": -0.6065,
+          "dea": -1.9433,
+          "histogram": 1.3368,
+          "signal": "多方",
+          "score": 8
+        },
+        "kd": {
+          "k": 81.76,
+          "d": 73.51,
+          "signal": "偏強",
+          "score": 5
+        },
+        "volume": {
+          "today": 506103.0,
+          "avg5": 391532.6,
+          "ratio": 1.29,
+          "signal": "量增",
+          "score": 3
+        },
+        "breakout": {
+          "high20": 65.1,
+          "low20": 44.9,
+          "distance_to_high20_percent": -5.99,
+          "distance_to_low20_percent": 36.3,
+          "signal": "20日區間內"
+        },
+        "breakout_strategy": {
+          "data_available": true,
+          "latest_date": "2026-12-08",
+          "latest_high": 63.1,
+          "latest_low": 58.7,
+          "status": "inactive",
+          "signal": "none",
+          "message": "目前未符合盤整或突破條件",
+          "bollinger": {
+            "period": 20,
+            "std_multiplier": 2.0,
+            "std_method": "population",
+            "middle": 55.7475,
+            "upper": 65.2506,
+            "lower": 46.2444,
+            "bandwidth": 34.0935,
+            "previous_bandwidth": 33.7458,
+            "bandwidth_expanding": true
+          },
+          "contraction": {
+            "lookback": 120,
+            "percentile": 20.0,
+            "threshold": 10.3941,
+            "current_bandwidth": 34.0935,
+            "is_contracted": false
+          },
+          "sideways": {
+            "observation_days": 20,
+            "range_percent": 36.2673,
+            "threshold_percent": 10.0,
+            "is_sideways": false
+          },
+          "volume": {
+            "today": 506103.0,
+            "previous_avg20": 260488.8,
+            "ratio": 1.9429,
+            "required_multiple": 1.5,
+            "qualified": true
+          },
+          "candle": {
+            "open": 60.2,
+            "close": 61.2,
+            "bullish": true
+          },
+          "kd_golden_cross": {
+            "occurred": false,
+            "k": 81.76,
+            "d": 73.51
+          },
+          "stop_condition_met": false,
+          "conditions": {
+            "above_upper_band": false,
+            "bullish_candle": true,
+            "volume_qualified": true,
+            "bandwidth_expanding": true,
+            "buy_signal": false
+          }
+        },
+        "message": "技術面偏多"
+      },
+      "valuation": {
+        "valuation_date": "2026-12-08",
+        "stock_name": "迎廣",
+        "close_price": 61.2,
+        "pe_ratio": 12.83,
+        "pb_ratio": 2.37,
+        "dividend_yield": 3.27,
+        "dividend_year": 114,
+        "financial_period": "115/3",
+        "data_available": true,
+        "message": ""
+      },
+      "chip_score": 13.4,
+      "chip_score_details": {
+        "foreign": {
+          "score": 3.05,
+          "max_score": 7.0,
+          "daily_signal": -1,
+          "5d_signal": -1,
+          "20d_signal": 1,
+          "consecutive_days": 4,
+          "trend": "賣超"
+        },
+        "trust": {
+          "score": 7.0,
+          "max_score": 7.0,
+          "daily_signal": 1,
+          "5d_signal": 1,
+          "20d_signal": 1,
+          "consecutive_days": 4,
+          "trend": "買超"
+        },
+        "dealer": {
+          "score": 3.3,
+          "max_score": 6.0,
+          "daily_signal": 0,
+          "5d_signal": -1,
+          "20d_signal": 1,
+          "consecutive_days": 0,
+          "trend": "持平"
+        }
+      },
+      "score_breakdown": {
+        "fundamental": 15.0,
+        "chip": 13.4,
+        "technical": 30.0
+      },
+      "score": 58.4,
+      "status": "⚪ 中性",
+      "data_quality": {
+        "complete": true,
+        "data_complete": true,
+        "score_complete": true,
+        "missing_items": []
+      }
+    },
+    {
+      "stock_id": "2034",
+      "analysis_date": "2026-12-09",
+      "revenue": {
+        "score": 25,
+        "latest_yoy": 63.12900366625036,
+        "trend": "未連續增加",
+        "latest_revenue": 1457649000.0,
+        "latest_revenue_month": "2026-11",
+        "message": "營收年增率為正",
+        "data_available": true
+      },
+      "foreign_holding": {
+        "score": 15,
+        "trend": "整體增加",
+        "latest_percent": 9.87,
+        "change_periods": 0.17999999999999972,
+        "latest_date": "2026-12-08",
+        "message": "最近 4 期外資持股比例整體增加",
+        "data_available": true
+      },
+      "institutional": {
+        "data_available": true,
+        "latest_date": "2026-12-08",
+        "foreign": {
+          "latest_net_shares": -7875,
+          "latest_net_lots": -7.9,
+          "net_5d_shares": 2007882,
+          "net_5d_lots": 2007.9,
+          "net_20d_shares": 6554860,
+          "net_20d_lots": 6554.9,
+          "consecutive_days": 1,
+          "trend": "賣超"
+        },
+        "trust": {
+          "latest_net_shares": 0,
+          "latest_net_lots": 0.0,
+          "net_5d_shares": -7000,
+          "net_5d_lots": -7.0,
+          "net_20d_shares": -885000,
+          "net_20d_lots": -885.0,
+          "consecutive_days": 0,
+          "trend": "持平"
+        },
+        "dealer": {
+          "latest_net_shares": 4879,
+          "latest_net_lots": 4.9,
+          "net_5d_shares": -35978,
+          "net_5d_lots": -36.0,
+          "net_20d_shares": -223570,
+          "net_20d_lots": -223.6,
+          "consecutive_days": 1,
+          "trend": "買超"
+        },
+        "summary": "三大法人方向分歧",
+        "message": "分析完成"
+      },
+      "technical": {
+        "score": 20,
+        "data_available": true,
+        "latest_date": "2026-12-08",
+        "latest_close": 21.6,
+        "ma": {
+          "ma5": 21.51,
+          "ma10": 21.31,
+          "ma20": 21.82,
+          "ma60": 22.47,
+          "trend": "中期偏弱",
+          "score": 2
+        },
+        "rsi": {
+          "value": 47.68,
+          "signal": "中性偏弱",
+          "score": 4
+        },
+        "macd": {
+          "dif": -0.352,
+          "dea": -0.4138,
+          "histogram": 0.0618,
+          "signal": "多方",
+          "score": 8
+        },
+        "kd": {
+          "k": 61.31,
+          "d": 58.68,
+          "signal": "偏強",
+          "score": 5
+        },
+        "volume": {
+          "today": 591065.0,
+          "avg5": 982389.4,
+          "ratio": 0.6,
+          "signal": "量縮",
+          "score": 1
+        },
+        "breakout": {
+          "high20": 25.2,
+          "low20": 19.6,
+          "distance_to_high20_percent": -14.29,
+          "distance_to_low20_percent": 10.2,
+          "signal": "20日區間內"
+        },
+        "breakout_strategy": {
+          "data_available": true,
+          "latest_date": "2026-12-08",
+          "latest_high": 21.6,
+          "latest_low": 21.15,
+          "status": "inactive",
+          "signal": "none",
+          "message": "目前未符合盤整或突破條件",
+          "bollinger": {
+            "period": 20,
+            "std_multiplier": 2.0,
+            "std_method": "population",
+            "middle": 21.8225,
+            "upper": 24.3078,
+            "lower": 19.3372,
+            "bandwidth": 22.777,
+            "previous_bandwidth": 23.7742,
+            "bandwidth_expanding": false
+          },
+          "contraction": {
+            "lookback": 120,
+            "percentile": 20.0,
+            "threshold": 6.4514,
+            "current_bandwidth": 22.777,
+            "is_contracted": false
+          },
+          "sideways": {
+            "observation_days": 20,
+            "range_percent": 25.5416,
+            "threshold_percent": 10.0,
+            "is_sideways": false
+          },
+          "volume": {
+            "today": 591065.0,
+            "previous_avg20": 1844159.65,
+            "ratio": 0.3205,
+            "required_multiple": 1.5,
+            "qualified": false
+          },
+          "candle": {
+            "open": 21.15,
+            "close": 21.6,
+            "bullish": true
+          },
+          "kd_golden_cross": {
+            "occurred": false,
+            "k": 61.31,
+            "d": 58.68
+          },
+          "stop_condition_met": true,
+          "conditions": {
+            "above_upper_band": false,
+            "bullish_candle": true,
+            "volume_qualified": false,
+            "bandwidth_expanding": false,
+            "buy_signal": false
+          }
+        },
+        "message": "技術面中性"
+      },
+      "valuation": {
+        "valuation_date": "2026-12-08",
+        "stock_name": "允強",
+        "close_price": 21.6,
+        "pe_ratio": 51.43,
+        "pb_ratio": 1.18,
+        "dividend_yield": 4.63,
+        "dividend_year": 114,
+        "financial_period": "115/3",
+        "data_available": true,
+        "message": ""
+      },
+      "chip_score": 7.5,
+      "chip_score_details": {
+        "foreign": {
+          "score": 5.6,
+          "max_score": 7.0,
+          "daily_signal": -1,
+          "5d_signal": 1,
+          "20d_signal": 1,
+          "consecutive_days": 1,
+          "trend": "賣超"
+        },
+        "trust": {
+          "score": 0.7,
+          "max_score": 7.0,
+          "daily_signal": 0,
+          "5d_signal": -1,
+          "20d_signal": -1,
+          "consecutive_days": 0,
+          "trend": "持平"
+        },
+        "dealer": {
+          "score": 1.2,
+          "max_score": 6.0,
+          "daily_signal": 1,
+          "5d_signal": -1,
+          "20d_signal": -1,
+          "consecutive_days": 1,
+          "trend": "買超"
+        }
+      },
+      "score_breakdown": {
+        "fundamental": 25.0,
+        "chip": 7.5,
+        "technical": 20.0
+      },
+      "score": 52.5,
       "status": "⚪ 中性",
       "data_quality": {
         "complete": true,
@@ -668,7 +886,7 @@
     },
     {
       "stock_id": "2330",
-      "analysis_date": "2026-12-08",
+      "analysis_date": "2026-12-09",
       "revenue": {
         "score": 25,
         "latest_yoy": 59.7097576007009,
@@ -681,98 +899,98 @@
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 67.55,
-        "change_periods": -0.04000000000000625,
-        "latest_date": "2026-12-07",
+        "latest_percent": 67.51,
+        "change_periods": -0.0799999999999983,
+        "latest_date": "2026-12-08",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
       "institutional": {
         "data_available": true,
-        "latest_date": "2026-12-07",
+        "latest_date": "2026-12-08",
         "foreign": {
-          "latest_net_shares": -3972145,
-          "latest_net_lots": -3972.1,
-          "net_5d_shares": -6452938,
-          "net_5d_lots": -6452.9,
-          "net_20d_shares": -139482892,
-          "net_20d_lots": -139482.9,
-          "consecutive_days": 3,
+          "latest_net_shares": -11325997,
+          "latest_net_lots": -11326.0,
+          "net_5d_shares": -16629560,
+          "net_5d_lots": -16629.6,
+          "net_20d_shares": -142627119,
+          "net_20d_lots": -142627.1,
+          "consecutive_days": 4,
           "trend": "賣超"
         },
         "trust": {
-          "latest_net_shares": -3044172,
-          "latest_net_lots": -3044.2,
-          "net_5d_shares": -4663625,
-          "net_5d_lots": -4663.6,
-          "net_20d_shares": 17892318,
-          "net_20d_lots": 17892.3,
-          "consecutive_days": 5,
+          "latest_net_shares": -184421,
+          "latest_net_lots": -184.4,
+          "net_5d_shares": -4357259,
+          "net_5d_lots": -4357.3,
+          "net_20d_shares": 12073562,
+          "net_20d_lots": 12073.6,
+          "consecutive_days": 6,
           "trend": "賣超"
         },
         "dealer": {
-          "latest_net_shares": 910810,
-          "latest_net_lots": 910.8,
-          "net_5d_shares": 119650,
-          "net_5d_lots": 119.7,
-          "net_20d_shares": 28679275,
-          "net_20d_lots": 28679.3,
-          "consecutive_days": 1,
+          "latest_net_shares": 911035,
+          "latest_net_lots": 911.0,
+          "net_5d_shares": 844027,
+          "net_5d_lots": 844.0,
+          "net_20d_shares": 30356782,
+          "net_20d_lots": 30356.8,
+          "consecutive_days": 2,
           "trend": "買超"
         },
         "summary": "三大法人方向分歧",
         "message": "分析完成"
       },
       "technical": {
-        "score": 19,
+        "score": 18,
         "data_available": true,
-        "latest_date": "2026-12-07",
-        "latest_close": 2140.0,
+        "latest_date": "2026-12-08",
+        "latest_close": 2130.0,
         "ma": {
-          "ma5": 2261.0,
-          "ma10": 2229.0,
-          "ma20": 2217.5,
-          "ma60": 2357.75,
+          "ma5": 2231.0,
+          "ma10": 2219.0,
+          "ma20": 2209.75,
+          "ma60": 2352.08,
           "trend": "中期偏弱",
           "score": 2
         },
         "rsi": {
-          "value": 42.2,
+          "value": 41.62,
           "signal": "中性偏弱",
           "score": 4
         },
         "macd": {
-          "dif": -24.3932,
-          "dea": -38.4602,
-          "histogram": 14.067,
+          "dif": -30.1248,
+          "dea": -36.8,
+          "histogram": 6.6753,
           "signal": "多方",
           "score": 8
         },
         "kd": {
-          "k": 64.78,
-          "d": 70.29,
-          "signal": "中性",
-          "score": 3
+          "k": 46.59,
+          "d": 62.39,
+          "signal": "偏弱",
+          "score": 1
         },
         "volume": {
-          "today": 34631897.0,
-          "avg5": 31849252.8,
-          "ratio": 1.09,
-          "signal": "量能正常",
-          "score": 2
+          "today": 39129002.0,
+          "avg5": 31625065.8,
+          "ratio": 1.24,
+          "signal": "量增",
+          "score": 3
         },
         "breakout": {
           "high20": 2395.0,
           "low20": 1970.0,
-          "distance_to_high20_percent": -10.65,
-          "distance_to_low20_percent": 8.63,
+          "distance_to_high20_percent": -11.06,
+          "distance_to_low20_percent": 8.12,
           "signal": "20日區間內"
         },
         "breakout_strategy": {
           "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 2235.0,
-          "latest_low": 2140.0,
+          "latest_date": "2026-12-08",
+          "latest_high": 2150.0,
+          "latest_low": 2105.0,
           "status": "inactive",
           "signal": "none",
           "message": "目前未符合盤整或突破條件",
@@ -780,47 +998,47 @@
             "period": 20,
             "std_multiplier": 2.0,
             "std_method": "population",
-            "middle": 2217.5,
-            "upper": 2424.3937,
-            "lower": 2010.6063,
-            "bandwidth": 18.6601,
-            "previous_bandwidth": 18.3507,
+            "middle": 2209.75,
+            "upper": 2417.5594,
+            "lower": 2001.9406,
+            "bandwidth": 18.8084,
+            "previous_bandwidth": 18.6601,
             "bandwidth_expanding": true
           },
           "contraction": {
             "lookback": 120,
             "percentile": 20.0,
             "threshold": 6.7978,
-            "current_bandwidth": 18.6601,
+            "current_bandwidth": 18.8084,
             "is_contracted": false
           },
           "sideways": {
             "observation_days": 20,
-            "range_percent": 19.1248,
+            "range_percent": 19.1657,
             "threshold_percent": 10.0,
             "is_sideways": false
           },
           "volume": {
-            "today": 34631897.0,
-            "previous_avg20": 46921057.65,
-            "ratio": 0.7381,
+            "today": 39129002.0,
+            "previous_avg20": 46358491.6,
+            "ratio": 0.8441,
             "required_multiple": 1.5,
             "qualified": false
           },
           "candle": {
-            "open": 2215.0,
-            "close": 2140.0,
-            "bullish": false
+            "open": 2125.0,
+            "close": 2130.0,
+            "bullish": true
           },
           "kd_golden_cross": {
             "occurred": false,
-            "k": 64.78,
-            "d": 70.29
+            "k": 46.59,
+            "d": 62.39
           },
           "stop_condition_met": true,
           "conditions": {
             "above_upper_band": false,
-            "bullish_candle": false,
+            "bullish_candle": true,
             "volume_qualified": false,
             "bandwidth_expanding": true,
             "buy_signal": false
@@ -829,11 +1047,11 @@
         "message": "技術面偏弱"
       },
       "valuation": {
-        "valuation_date": "2026-12-07",
+        "valuation_date": "2026-12-08",
         "stock_name": "台積電",
-        "close_price": 2140,
-        "pe_ratio": 21.78,
-        "pb_ratio": 7.93,
+        "close_price": 2130,
+        "pe_ratio": 21.68,
+        "pb_ratio": 7.89,
         "dividend_yield": 1.03,
         "dividend_year": 114,
         "financial_period": "115/3",
@@ -848,16 +1066,16 @@
           "daily_signal": -1,
           "5d_signal": -1,
           "20d_signal": -1,
-          "consecutive_days": 3,
+          "consecutive_days": 4,
           "trend": "賣超"
         },
         "trust": {
-          "score": 3.01,
+          "score": 2.98,
           "max_score": 7.0,
           "daily_signal": -1,
           "5d_signal": -1,
           "20d_signal": 1,
-          "consecutive_days": 5,
+          "consecutive_days": 6,
           "trend": "賣超"
         },
         "dealer": {
@@ -866,232 +1084,14 @@
           "daily_signal": 1,
           "5d_signal": 1,
           "20d_signal": 1,
-          "consecutive_days": 1,
+          "consecutive_days": 2,
           "trend": "買超"
         }
       },
       "score_breakdown": {
         "fundamental": 25.0,
         "chip": 9.0,
-        "technical": 19.0
-      },
-      "score": 53.0,
-      "status": "⚪ 中性",
-      "data_quality": {
-        "complete": true,
-        "data_complete": true,
-        "score_complete": true,
-        "missing_items": []
-      }
-    },
-    {
-      "stock_id": "2034",
-      "analysis_date": "2026-12-08",
-      "revenue": {
-        "score": 25,
-        "latest_yoy": 63.12900366625036,
-        "trend": "未連續增加",
-        "latest_revenue": 1457649000.0,
-        "latest_revenue_month": "2026-11",
-        "message": "營收年增率為正",
-        "data_available": true
-      },
-      "foreign_holding": {
-        "score": 20,
-        "trend": "連續增加",
-        "latest_percent": 9.87,
-        "change_periods": 0.33999999999999986,
-        "latest_date": "2026-12-07",
-        "message": "最近 4 期外資持股比例連續增加",
-        "data_available": true
-      },
-      "institutional": {
-        "data_available": true,
-        "latest_date": "2026-12-07",
-        "foreign": {
-          "latest_net_shares": 240458,
-          "latest_net_lots": 240.5,
-          "net_5d_shares": 2385162,
-          "net_5d_lots": 2385.2,
-          "net_20d_shares": 7262241,
-          "net_20d_lots": 7262.2,
-          "consecutive_days": 6,
-          "trend": "買超"
-        },
-        "trust": {
-          "latest_net_shares": -7000,
-          "latest_net_lots": -7.0,
-          "net_5d_shares": -7000,
-          "net_5d_lots": -7.0,
-          "net_20d_shares": -884000,
-          "net_20d_lots": -884.0,
-          "consecutive_days": 1,
-          "trend": "賣超"
-        },
-        "dealer": {
-          "latest_net_shares": -16610,
-          "latest_net_lots": -16.6,
-          "net_5d_shares": -76634,
-          "net_5d_lots": -76.6,
-          "net_20d_shares": -291072,
-          "net_20d_lots": -291.1,
-          "consecutive_days": 1,
-          "trend": "賣超"
-        },
-        "summary": "三大法人方向分歧",
-        "message": "分析完成"
-      },
-      "technical": {
-        "score": 20,
-        "data_available": true,
-        "latest_date": "2026-12-07",
-        "latest_close": 21.25,
-        "ma": {
-          "ma5": 21.57,
-          "ma10": 21.28,
-          "ma20": 21.92,
-          "ma60": 22.46,
-          "trend": "中期偏弱",
-          "score": 2
-        },
-        "rsi": {
-          "value": 44.81,
-          "signal": "中性偏弱",
-          "score": 4
-        },
-        "macd": {
-          "dif": -0.3882,
-          "dea": -0.4292,
-          "histogram": 0.041,
-          "signal": "多方",
-          "score": 8
-        },
-        "kd": {
-          "k": 62.55,
-          "d": 57.36,
-          "signal": "偏強",
-          "score": 5
-        },
-        "volume": {
-          "today": 590530.0,
-          "avg5": 1033607.8,
-          "ratio": 0.57,
-          "signal": "量縮",
-          "score": 1
-        },
-        "breakout": {
-          "high20": 25.2,
-          "low20": 19.6,
-          "distance_to_high20_percent": -15.67,
-          "distance_to_low20_percent": 8.42,
-          "signal": "20日區間內"
-        },
-        "breakout_strategy": {
-          "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 21.5,
-          "latest_low": 20.95,
-          "status": "inactive",
-          "signal": "none",
-          "message": "目前未符合盤整或突破條件",
-          "bollinger": {
-            "period": 20,
-            "std_multiplier": 2.0,
-            "std_method": "population",
-            "middle": 21.925,
-            "upper": 24.5312,
-            "lower": 19.3188,
-            "bandwidth": 23.7742,
-            "previous_bandwidth": 23.6356,
-            "bandwidth_expanding": true
-          },
-          "contraction": {
-            "lookback": 120,
-            "percentile": 20.0,
-            "threshold": 6.3902,
-            "current_bandwidth": 23.7742,
-            "is_contracted": false
-          },
-          "sideways": {
-            "observation_days": 20,
-            "range_percent": 25.469,
-            "threshold_percent": 10.0,
-            "is_sideways": false
-          },
-          "volume": {
-            "today": 590530.0,
-            "previous_avg20": 1886749.95,
-            "ratio": 0.313,
-            "required_multiple": 1.5,
-            "qualified": false
-          },
-          "candle": {
-            "open": 21.5,
-            "close": 21.25,
-            "bullish": false
-          },
-          "kd_golden_cross": {
-            "occurred": false,
-            "k": 62.55,
-            "d": 57.36
-          },
-          "stop_condition_met": true,
-          "conditions": {
-            "above_upper_band": false,
-            "bullish_candle": false,
-            "volume_qualified": false,
-            "bandwidth_expanding": true,
-            "buy_signal": false
-          }
-        },
-        "message": "技術面中性"
-      },
-      "valuation": {
-        "valuation_date": "2026-12-07",
-        "stock_name": "允強",
-        "close_price": 21.25,
-        "pe_ratio": 50.6,
-        "pb_ratio": 1.16,
-        "dividend_yield": 4.71,
-        "dividend_year": 114,
-        "financial_period": "115/3",
-        "data_available": true,
-        "message": ""
-      },
-      "chip_score": 7.0,
-      "chip_score_details": {
-        "foreign": {
-          "score": 7.0,
-          "max_score": 7.0,
-          "daily_signal": 1,
-          "5d_signal": 1,
-          "20d_signal": 1,
-          "consecutive_days": 6,
-          "trend": "買超"
-        },
-        "trust": {
-          "score": 0.0,
-          "max_score": 7.0,
-          "daily_signal": -1,
-          "5d_signal": -1,
-          "20d_signal": -1,
-          "consecutive_days": 1,
-          "trend": "賣超"
-        },
-        "dealer": {
-          "score": 0.0,
-          "max_score": 6.0,
-          "daily_signal": -1,
-          "5d_signal": -1,
-          "20d_signal": -1,
-          "consecutive_days": 1,
-          "trend": "賣超"
-        }
-      },
-      "score_breakdown": {
-        "fundamental": 25.0,
-        "chip": 7.0,
-        "technical": 20.0
+        "technical": 18.0
       },
       "score": 52.0,
       "status": "⚪ 中性",
@@ -1103,232 +1103,14 @@
       }
     },
     {
-      "stock_id": "1101",
-      "analysis_date": "2026-12-08",
-      "revenue": {
-        "score": 30,
-        "latest_yoy": 17.828005954078918,
-        "trend": "連續增加",
-        "latest_revenue": 16357176000.0,
-        "latest_revenue_month": "2026-10",
-        "message": "營收年增率為正",
-        "data_available": true
-      },
-      "foreign_holding": {
-        "score": 0,
-        "trend": "整體減少",
-        "latest_percent": 13.81,
-        "change_periods": -0.02999999999999936,
-        "latest_date": "2026-12-07",
-        "message": "最近 4 期外資持股比例整體減少",
-        "data_available": true
-      },
-      "institutional": {
-        "data_available": true,
-        "latest_date": "2026-12-07",
-        "foreign": {
-          "latest_net_shares": -682242,
-          "latest_net_lots": -682.2,
-          "net_5d_shares": -12348265,
-          "net_5d_lots": -12348.3,
-          "net_20d_shares": 12214859,
-          "net_20d_lots": 12214.9,
-          "consecutive_days": 5,
-          "trend": "賣超"
-        },
-        "trust": {
-          "latest_net_shares": -148000,
-          "latest_net_lots": -148.0,
-          "net_5d_shares": 459000,
-          "net_5d_lots": 459.0,
-          "net_20d_shares": -1689000,
-          "net_20d_lots": -1689.0,
-          "consecutive_days": 3,
-          "trend": "賣超"
-        },
-        "dealer": {
-          "latest_net_shares": 66909,
-          "latest_net_lots": 66.9,
-          "net_5d_shares": 713206,
-          "net_5d_lots": 713.2,
-          "net_20d_shares": 1613101,
-          "net_20d_lots": 1613.1,
-          "consecutive_days": 3,
-          "trend": "買超"
-        },
-        "summary": "三大法人方向分歧",
-        "message": "分析完成"
-      },
-      "technical": {
-        "score": 8,
-        "data_available": true,
-        "latest_date": "2026-12-07",
-        "latest_close": 24.35,
-        "ma": {
-          "ma5": 24.88,
-          "ma10": 24.95,
-          "ma20": 25.64,
-          "ma60": 25.91,
-          "trend": "中期偏弱",
-          "score": 2
-        },
-        "rsi": {
-          "value": 37.22,
-          "signal": "偏弱",
-          "score": 2
-        },
-        "macd": {
-          "dif": -0.5096,
-          "dea": -0.4184,
-          "histogram": -0.0912,
-          "signal": "空方",
-          "score": 1
-        },
-        "kd": {
-          "k": 34.66,
-          "d": 38.19,
-          "signal": "偏弱",
-          "score": 1
-        },
-        "volume": {
-          "today": 14394356.0,
-          "avg5": 16430608.6,
-          "ratio": 0.88,
-          "signal": "量能正常",
-          "score": 2
-        },
-        "breakout": {
-          "high20": 28.15,
-          "low20": 24.0,
-          "distance_to_high20_percent": -13.5,
-          "distance_to_low20_percent": 1.46,
-          "signal": "接近20日低點"
-        },
-        "breakout_strategy": {
-          "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 24.6,
-          "latest_low": 24.25,
-          "status": "inactive",
-          "signal": "none",
-          "message": "目前未符合盤整或突破條件",
-          "bollinger": {
-            "period": 20,
-            "std_multiplier": 2.0,
-            "std_method": "population",
-            "middle": 25.635,
-            "upper": 27.7912,
-            "lower": 23.4788,
-            "bandwidth": 16.8221,
-            "previous_bandwidth": 16.5268,
-            "bandwidth_expanding": true
-          },
-          "contraction": {
-            "lookback": 120,
-            "percentile": 20.0,
-            "threshold": 5.3661,
-            "current_bandwidth": 16.8221,
-            "is_contracted": false
-          },
-          "sideways": {
-            "observation_days": 20,
-            "range_percent": 16.1118,
-            "threshold_percent": 10.0,
-            "is_sideways": false
-          },
-          "volume": {
-            "today": 14394356.0,
-            "previous_avg20": 27804665.7,
-            "ratio": 0.5177,
-            "required_multiple": 1.5,
-            "qualified": false
-          },
-          "candle": {
-            "open": 24.55,
-            "close": 24.35,
-            "bullish": false
-          },
-          "kd_golden_cross": {
-            "occurred": false,
-            "k": 34.66,
-            "d": 38.19
-          },
-          "stop_condition_met": true,
-          "conditions": {
-            "above_upper_band": false,
-            "bullish_candle": false,
-            "volume_qualified": false,
-            "bandwidth_expanding": true,
-            "buy_signal": false
-          }
-        },
-        "message": "技術面弱勢"
-      },
-      "valuation": {
-        "valuation_date": "2026-12-07",
-        "stock_name": "台泥",
-        "close_price": 24.35,
-        "pe_ratio": 69.57,
-        "pb_ratio": 0.78,
-        "dividend_yield": 3.29,
-        "dividend_year": 114,
-        "financial_period": "115/3",
-        "data_available": true,
-        "message": ""
-      },
-      "chip_score": 11.4,
-      "chip_score_details": {
-        "foreign": {
-          "score": 3.01,
-          "max_score": 7.0,
-          "daily_signal": -1,
-          "5d_signal": -1,
-          "20d_signal": 1,
-          "consecutive_days": 5,
-          "trend": "賣超"
-        },
-        "trust": {
-          "score": 2.38,
-          "max_score": 7.0,
-          "daily_signal": -1,
-          "5d_signal": 1,
-          "20d_signal": -1,
-          "consecutive_days": 3,
-          "trend": "賣超"
-        },
-        "dealer": {
-          "score": 6.0,
-          "max_score": 6.0,
-          "daily_signal": 1,
-          "5d_signal": 1,
-          "20d_signal": 1,
-          "consecutive_days": 3,
-          "trend": "買超"
-        }
-      },
-      "score_breakdown": {
-        "fundamental": 30.0,
-        "chip": 11.4,
-        "technical": 8.0
-      },
-      "score": 49.4,
-      "status": "🟠 偏弱",
-      "data_quality": {
-        "complete": true,
-        "data_complete": true,
-        "score_complete": true,
-        "missing_items": []
-      }
-    },
-    {
       "stock_id": "6750",
-      "analysis_date": "2026-12-08",
+      "analysis_date": "2026-12-09",
       "revenue": {
-        "score": 20,
-        "latest_yoy": 22.520121447987094,
+        "score": 25,
+        "latest_yoy": 49.32533733133433,
         "trend": "未連續增加",
-        "latest_revenue": 323632000.0,
-        "latest_revenue_month": "2026-10",
+        "latest_revenue": 526884000.0,
+        "latest_revenue_month": "2026-11",
         "message": "營收年增率為正",
         "data_available": true
       },
@@ -1343,16 +1125,16 @@
       },
       "institutional": {
         "data_available": true,
-        "latest_date": "2026-12-03",
+        "latest_date": "2026-12-08",
         "foreign": {
-          "latest_net_shares": 1194,
-          "latest_net_lots": 1.2,
-          "net_5d_shares": -13472,
-          "net_5d_lots": -13.5,
-          "net_20d_shares": -21167,
-          "net_20d_lots": -21.2,
+          "latest_net_shares": -1172,
+          "latest_net_lots": -1.2,
+          "net_5d_shares": -13644,
+          "net_5d_lots": -13.6,
+          "net_20d_shares": -17310,
+          "net_20d_lots": -17.3,
           "consecutive_days": 1,
-          "trend": "買超"
+          "trend": "賣超"
         },
         "trust": {
           "latest_net_shares": 0,
@@ -1391,14 +1173,14 @@
           "score": 2
         },
         "rsi": {
-          "value": 42.19,
+          "value": 42.22,
           "signal": "中性偏弱",
           "score": 4
         },
         "macd": {
-          "dif": -1.2563,
-          "dea": -1.3282,
-          "histogram": 0.0719,
+          "dif": -1.2566,
+          "dea": -1.3286,
+          "histogram": 0.072,
           "signal": "多方",
           "score": 8
         },
@@ -1494,16 +1276,16 @@
         "data_available": false,
         "message": "估值 CSV 查無股票 6750"
       },
-      "chip_score": 7.9,
+      "chip_score": 6.5,
       "chip_score_details": {
         "foreign": {
-          "score": 1.4,
+          "score": 0.0,
           "max_score": 7.0,
-          "daily_signal": 1,
+          "daily_signal": -1,
           "5d_signal": -1,
           "20d_signal": -1,
           "consecutive_days": 1,
-          "trend": "買超"
+          "trend": "賣超"
         },
         "trust": {
           "score": 3.5,
@@ -1525,12 +1307,12 @@
         }
       },
       "score_breakdown": {
-        "fundamental": 20.0,
-        "chip": 7.9,
+        "fundamental": 25.0,
+        "chip": 6.5,
         "technical": 20.0
       },
-      "score": 47.9,
-      "status": "🟠 偏弱",
+      "score": 51.5,
+      "status": "⚪ 中性",
       "data_quality": {
         "complete": false,
         "data_complete": false,
@@ -1541,8 +1323,226 @@
       }
     },
     {
+      "stock_id": "1101",
+      "analysis_date": "2026-12-09",
+      "revenue": {
+        "score": 30,
+        "latest_yoy": 17.828005954078918,
+        "trend": "連續增加",
+        "latest_revenue": 16357176000.0,
+        "latest_revenue_month": "2026-10",
+        "message": "營收年增率為正",
+        "data_available": true
+      },
+      "foreign_holding": {
+        "score": 0,
+        "trend": "整體減少",
+        "latest_percent": 13.76,
+        "change_periods": -0.0600000000000005,
+        "latest_date": "2026-12-08",
+        "message": "最近 4 期外資持股比例整體減少",
+        "data_available": true
+      },
+      "institutional": {
+        "data_available": true,
+        "latest_date": "2026-12-08",
+        "foreign": {
+          "latest_net_shares": -888566,
+          "latest_net_lots": -888.6,
+          "net_5d_shares": -8875933,
+          "net_5d_lots": -8875.9,
+          "net_20d_shares": 3050321,
+          "net_20d_lots": 3050.3,
+          "consecutive_days": 6,
+          "trend": "賣超"
+        },
+        "trust": {
+          "latest_net_shares": -2000,
+          "latest_net_lots": -2.0,
+          "net_5d_shares": 487000,
+          "net_5d_lots": 487.0,
+          "net_20d_shares": 2367000,
+          "net_20d_lots": 2367.0,
+          "consecutive_days": 4,
+          "trend": "賣超"
+        },
+        "dealer": {
+          "latest_net_shares": -25419,
+          "latest_net_lots": -25.4,
+          "net_5d_shares": 627450,
+          "net_5d_lots": 627.5,
+          "net_20d_shares": 2002777,
+          "net_20d_lots": 2002.8,
+          "consecutive_days": 1,
+          "trend": "賣超"
+        },
+        "summary": "三大法人同步賣超",
+        "message": "分析完成"
+      },
+      "technical": {
+        "score": 7,
+        "data_available": true,
+        "latest_date": "2026-12-08",
+        "latest_close": 24.4,
+        "ma": {
+          "ma5": 24.7,
+          "ma10": 24.88,
+          "ma20": 25.49,
+          "ma60": 25.91,
+          "trend": "中期偏弱",
+          "score": 2
+        },
+        "rsi": {
+          "value": 37.83,
+          "signal": "偏弱",
+          "score": 2
+        },
+        "macd": {
+          "dif": -0.5287,
+          "dea": -0.4405,
+          "histogram": -0.0882,
+          "signal": "空方",
+          "score": 1
+        },
+        "kd": {
+          "k": 27.27,
+          "d": 34.55,
+          "signal": "偏弱",
+          "score": 1
+        },
+        "volume": {
+          "today": 8727809.0,
+          "avg5": 14961875.2,
+          "ratio": 0.58,
+          "signal": "量縮",
+          "score": 1
+        },
+        "breakout": {
+          "high20": 28.15,
+          "low20": 24.0,
+          "distance_to_high20_percent": -13.32,
+          "distance_to_low20_percent": 1.67,
+          "signal": "接近20日低點"
+        },
+        "breakout_strategy": {
+          "data_available": true,
+          "latest_date": "2026-12-08",
+          "latest_high": 24.55,
+          "latest_low": 24.2,
+          "status": "inactive",
+          "signal": "none",
+          "message": "目前未符合盤整或突破條件",
+          "bollinger": {
+            "period": 20,
+            "std_multiplier": 2.0,
+            "std_method": "population",
+            "middle": 25.49,
+            "upper": 27.5674,
+            "lower": 23.4126,
+            "bandwidth": 16.2997,
+            "previous_bandwidth": 16.8221,
+            "bandwidth_expanding": false
+          },
+          "contraction": {
+            "lookback": 120,
+            "percentile": 20.0,
+            "threshold": 5.3739,
+            "current_bandwidth": 16.2997,
+            "is_contracted": false
+          },
+          "sideways": {
+            "observation_days": 20,
+            "range_percent": 16.1888,
+            "threshold_percent": 10.0,
+            "is_sideways": false
+          },
+          "volume": {
+            "today": 8727809.0,
+            "previous_avg20": 26916777.55,
+            "ratio": 0.3243,
+            "required_multiple": 1.5,
+            "qualified": false
+          },
+          "candle": {
+            "open": 24.35,
+            "close": 24.4,
+            "bullish": true
+          },
+          "kd_golden_cross": {
+            "occurred": false,
+            "k": 27.27,
+            "d": 34.55
+          },
+          "stop_condition_met": true,
+          "conditions": {
+            "above_upper_band": false,
+            "bullish_candle": true,
+            "volume_qualified": false,
+            "bandwidth_expanding": false,
+            "buy_signal": false
+          }
+        },
+        "message": "技術面弱勢"
+      },
+      "valuation": {
+        "valuation_date": "2026-12-08",
+        "stock_name": "台泥",
+        "close_price": 24.4,
+        "pe_ratio": 69.71,
+        "pb_ratio": 0.78,
+        "dividend_yield": 3.28,
+        "dividend_year": 114,
+        "financial_period": "115/3",
+        "data_available": true,
+        "message": ""
+      },
+      "chip_score": 13.3,
+      "chip_score_details": {
+        "foreign": {
+          "score": 2.98,
+          "max_score": 7.0,
+          "daily_signal": -1,
+          "5d_signal": -1,
+          "20d_signal": 1,
+          "consecutive_days": 6,
+          "trend": "賣超"
+        },
+        "trust": {
+          "score": 5.5,
+          "max_score": 7.0,
+          "daily_signal": -1,
+          "5d_signal": 1,
+          "20d_signal": 1,
+          "consecutive_days": 4,
+          "trend": "賣超"
+        },
+        "dealer": {
+          "score": 4.8,
+          "max_score": 6.0,
+          "daily_signal": -1,
+          "5d_signal": 1,
+          "20d_signal": 1,
+          "consecutive_days": 1,
+          "trend": "賣超"
+        }
+      },
+      "score_breakdown": {
+        "fundamental": 30.0,
+        "chip": 13.3,
+        "technical": 7.0
+      },
+      "score": 50.3,
+      "status": "⚪ 中性",
+      "data_quality": {
+        "complete": true,
+        "data_complete": true,
+        "score_complete": true,
+        "missing_items": []
+      }
+    },
+    {
       "stock_id": "2377",
-      "analysis_date": "2026-12-08",
+      "analysis_date": "2026-12-09",
       "revenue": {
         "score": 0,
         "latest_yoy": -5.6416244422245025,
@@ -1555,98 +1555,98 @@
       "foreign_holding": {
         "score": 15,
         "trend": "整體增加",
-        "latest_percent": 21.61,
-        "change_periods": 0.28999999999999915,
-        "latest_date": "2026-12-07",
+        "latest_percent": 21.76,
+        "change_periods": 0.21000000000000085,
+        "latest_date": "2026-12-08",
         "message": "最近 4 期外資持股比例整體增加",
         "data_available": true
       },
       "institutional": {
         "data_available": true,
-        "latest_date": "2026-12-07",
+        "latest_date": "2026-12-08",
         "foreign": {
-          "latest_net_shares": -277220,
-          "latest_net_lots": -277.2,
-          "net_5d_shares": 3754442,
-          "net_5d_lots": 3754.4,
-          "net_20d_shares": -3375349,
-          "net_20d_lots": -3375.3,
+          "latest_net_shares": 1311833,
+          "latest_net_lots": 1311.8,
+          "net_5d_shares": 5219424,
+          "net_5d_lots": 5219.4,
+          "net_20d_shares": -486091,
+          "net_20d_lots": -486.1,
           "consecutive_days": 1,
-          "trend": "賣超"
+          "trend": "買超"
         },
         "trust": {
-          "latest_net_shares": -26556,
-          "latest_net_lots": -26.6,
-          "net_5d_shares": 861127,
-          "net_5d_lots": 861.1,
-          "net_20d_shares": -100595,
-          "net_20d_lots": -100.6,
-          "consecutive_days": 2,
-          "trend": "賣超"
+          "latest_net_shares": 233000,
+          "latest_net_lots": 233.0,
+          "net_5d_shares": 1105938,
+          "net_5d_lots": 1105.9,
+          "net_20d_shares": -138182,
+          "net_20d_lots": -138.2,
+          "consecutive_days": 1,
+          "trend": "買超"
         },
         "dealer": {
-          "latest_net_shares": -219043,
-          "latest_net_lots": -219.0,
-          "net_5d_shares": -56769,
-          "net_5d_lots": -56.8,
-          "net_20d_shares": 930663,
-          "net_20d_lots": 930.7,
-          "consecutive_days": 2,
-          "trend": "賣超"
+          "latest_net_shares": 10224,
+          "latest_net_lots": 10.2,
+          "net_5d_shares": 39455,
+          "net_5d_lots": 39.5,
+          "net_20d_shares": 1044451,
+          "net_20d_lots": 1044.5,
+          "consecutive_days": 1,
+          "trend": "買超"
         },
-        "summary": "三大法人同步賣超",
+        "summary": "三大法人同步買超",
         "message": "分析完成"
       },
       "technical": {
-        "score": 17,
+        "score": 24,
         "data_available": true,
-        "latest_date": "2026-12-07",
-        "latest_close": 122.5,
+        "latest_date": "2026-12-08",
+        "latest_close": 130.5,
         "ma": {
-          "ma5": 127.2,
-          "ma10": 128.4,
-          "ma20": 130.25,
-          "ma60": 146.47,
-          "trend": "中期偏弱",
-          "score": 2
+          "ma5": 127.5,
+          "ma10": 128.15,
+          "ma20": 129.78,
+          "ma60": 146.1,
+          "trend": "盤整",
+          "score": 5
         },
         "rsi": {
-          "value": 38.82,
-          "signal": "偏弱",
-          "score": 2
+          "value": 46.75,
+          "signal": "中性偏弱",
+          "score": 4
         },
         "macd": {
-          "dif": -5.607,
-          "dea": -6.0657,
-          "histogram": 0.4587,
+          "dif": -5.036,
+          "dea": -5.8601,
+          "histogram": 0.8241,
           "signal": "多方",
           "score": 8
         },
         "kd": {
-          "k": 53.78,
-          "d": 60.07,
-          "signal": "中性",
-          "score": 3
+          "k": 63.98,
+          "d": 61.37,
+          "signal": "偏強",
+          "score": 5
         },
         "volume": {
-          "today": 4380331.0,
-          "avg5": 4571505.8,
-          "ratio": 0.96,
+          "today": 5361823.0,
+          "avg5": 4917596.8,
+          "ratio": 1.09,
           "signal": "量能正常",
           "score": 2
         },
         "breakout": {
           "high20": 150.0,
           "low20": 114.5,
-          "distance_to_high20_percent": -18.33,
-          "distance_to_low20_percent": 6.99,
+          "distance_to_high20_percent": -13.0,
+          "distance_to_low20_percent": 13.97,
           "signal": "20日區間內"
         },
         "breakout_strategy": {
           "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 123.0,
-          "latest_low": 117.0,
+          "latest_date": "2026-12-08",
+          "latest_high": 131.5,
+          "latest_low": 120.0,
           "status": "inactive",
           "signal": "none",
           "message": "目前未符合盤整或突破條件",
@@ -1654,321 +1654,103 @@
             "period": 20,
             "std_multiplier": 2.0,
             "std_method": "population",
-            "middle": 130.25,
-            "upper": 144.0648,
-            "lower": 116.4352,
-            "bandwidth": 21.2128,
-            "previous_bandwidth": 21.9274,
+            "middle": 129.775,
+            "upper": 142.8497,
+            "lower": 116.7003,
+            "bandwidth": 20.1498,
+            "previous_bandwidth": 21.2128,
             "bandwidth_expanding": false
           },
           "contraction": {
             "lookback": 120,
             "percentile": 20.0,
             "threshold": 11.5838,
-            "current_bandwidth": 21.2128,
+            "current_bandwidth": 20.1498,
             "is_contracted": false
           },
           "sideways": {
             "observation_days": 20,
-            "range_percent": 27.0425,
+            "range_percent": 27.2553,
             "threshold_percent": 10.0,
             "is_sideways": false
           },
           "volume": {
-            "today": 4380331.0,
-            "previous_avg20": 6286766.45,
-            "ratio": 0.6968,
+            "today": 5361823.0,
+            "previous_avg20": 6257086.95,
+            "ratio": 0.8569,
             "required_multiple": 1.5,
             "qualified": false
           },
           "candle": {
-            "open": 123.0,
-            "close": 122.5,
-            "bullish": false
+            "open": 122.0,
+            "close": 130.5,
+            "bullish": true
           },
           "kd_golden_cross": {
-            "occurred": false,
-            "k": 53.78,
-            "d": 60.07
+            "occurred": true,
+            "k": 63.98,
+            "d": 61.37
           },
-          "stop_condition_met": true,
+          "stop_condition_met": false,
           "conditions": {
             "above_upper_band": false,
-            "bullish_candle": false,
+            "bullish_candle": true,
             "volume_qualified": false,
             "bandwidth_expanding": false,
             "buy_signal": false
           }
         },
-        "message": "技術面偏弱"
+        "message": "技術面中性"
       },
       "valuation": {
-        "valuation_date": "2026-12-07",
+        "valuation_date": "2026-12-08",
         "stock_name": "微星",
-        "close_price": 122.5,
-        "pe_ratio": 8.57,
-        "pb_ratio": 1.66,
-        "dividend_yield": 3.43,
+        "close_price": 130.5,
+        "pe_ratio": 9.13,
+        "pb_ratio": 1.77,
+        "dividend_yield": 3.22,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
         "message": ""
       },
-      "chip_score": 7.5,
+      "chip_score": 13.7,
       "chip_score_details": {
         "foreign": {
-          "score": 2.45,
-          "max_score": 7.0,
-          "daily_signal": -1,
-          "5d_signal": 1,
-          "20d_signal": -1,
-          "consecutive_days": 1,
-          "trend": "賣超"
-        },
-        "trust": {
-          "score": 2.42,
-          "max_score": 7.0,
-          "daily_signal": -1,
-          "5d_signal": 1,
-          "20d_signal": -1,
-          "consecutive_days": 2,
-          "trend": "賣超"
-        },
-        "dealer": {
-          "score": 2.67,
-          "max_score": 6.0,
-          "daily_signal": -1,
-          "5d_signal": -1,
-          "20d_signal": 1,
-          "consecutive_days": 2,
-          "trend": "賣超"
-        }
-      },
-      "score_breakdown": {
-        "fundamental": 0.0,
-        "chip": 7.5,
-        "technical": 17.0
-      },
-      "score": 24.5,
-      "status": "🔴 弱勢",
-      "data_quality": {
-        "complete": true,
-        "data_complete": true,
-        "score_complete": true,
-        "missing_items": []
-      }
-    },
-    {
-      "stock_id": "2812",
-      "analysis_date": "2026-12-08",
-      "revenue": {
-        "score": 0,
-        "latest_yoy": -15.125297039199747,
-        "trend": "未連續增加",
-        "latest_revenue": 1530829000.0,
-        "latest_revenue_month": "2026-10",
-        "message": "營收年增率為負",
-        "data_available": true
-      },
-      "foreign_holding": {
-        "score": 0,
-        "trend": "整體減少",
-        "latest_percent": 7.89,
-        "change_periods": -0.1900000000000004,
-        "latest_date": "2026-12-07",
-        "message": "最近 4 期外資持股比例整體減少",
-        "data_available": true
-      },
-      "institutional": {
-        "data_available": true,
-        "latest_date": "2026-12-07",
-        "foreign": {
-          "latest_net_shares": -3894021,
-          "latest_net_lots": -3894.0,
-          "net_5d_shares": -17553281,
-          "net_5d_lots": -17553.3,
-          "net_20d_shares": -43042207,
-          "net_20d_lots": -43042.2,
-          "consecutive_days": 7,
-          "trend": "賣超"
-        },
-        "trust": {
-          "latest_net_shares": 408000,
-          "latest_net_lots": 408.0,
-          "net_5d_shares": 1847000,
-          "net_5d_lots": 1847.0,
-          "net_20d_shares": 2132116,
-          "net_20d_lots": 2132.1,
-          "consecutive_days": 5,
-          "trend": "買超"
-        },
-        "dealer": {
-          "latest_net_shares": 0,
-          "latest_net_lots": 0.0,
-          "net_5d_shares": -125142,
-          "net_5d_lots": -125.1,
-          "net_20d_shares": -184895,
-          "net_20d_lots": -184.9,
-          "consecutive_days": 0,
-          "trend": "持平"
-        },
-        "summary": "三大法人方向分歧",
-        "message": "分析完成"
-      },
-      "technical": {
-        "score": 16,
-        "data_available": true,
-        "latest_date": "2026-12-07",
-        "latest_close": 15.7,
-        "ma": {
-          "ma5": 15.91,
-          "ma10": 16.05,
-          "ma20": 16.43,
-          "ma60": 17.99,
-          "trend": "中期偏弱",
-          "score": 2
-        },
-        "rsi": {
-          "value": 32.62,
-          "signal": "偏弱",
-          "score": 2
-        },
-        "macd": {
-          "dif": -0.5674,
-          "dea": -0.5868,
-          "histogram": 0.0194,
-          "signal": "多方",
-          "score": 8
-        },
-        "kd": {
-          "k": 18.93,
-          "d": 25.81,
-          "signal": "偏弱",
-          "score": 1
-        },
-        "volume": {
-          "today": 9942410.0,
-          "avg5": 8805085.8,
-          "ratio": 1.13,
-          "signal": "量增",
-          "score": 3
-        },
-        "breakout": {
-          "high20": 17.8,
-          "low20": 15.5,
-          "distance_to_high20_percent": -11.8,
-          "distance_to_low20_percent": 1.29,
-          "signal": "接近20日低點"
-        },
-        "breakout_strategy": {
-          "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 16.05,
-          "latest_low": 15.7,
-          "status": "inactive",
-          "signal": "none",
-          "message": "目前未符合盤整或突破條件",
-          "bollinger": {
-            "period": 20,
-            "std_multiplier": 2.0,
-            "std_method": "population",
-            "middle": 16.4325,
-            "upper": 17.6578,
-            "lower": 15.2072,
-            "bandwidth": 14.9127,
-            "previous_bandwidth": 15.4518,
-            "bandwidth_expanding": false
-          },
-          "contraction": {
-            "lookback": 120,
-            "percentile": 20.0,
-            "threshold": 4.526,
-            "current_bandwidth": 14.9127,
-            "is_contracted": false
-          },
-          "sideways": {
-            "observation_days": 20,
-            "range_percent": 13.9162,
-            "threshold_percent": 10.0,
-            "is_sideways": false
-          },
-          "volume": {
-            "today": 9942410.0,
-            "previous_avg20": 12639044.25,
-            "ratio": 0.7866,
-            "required_multiple": 1.5,
-            "qualified": false
-          },
-          "candle": {
-            "open": 16.05,
-            "close": 15.7,
-            "bullish": false
-          },
-          "kd_golden_cross": {
-            "occurred": false,
-            "k": 18.93,
-            "d": 25.81
-          },
-          "stop_condition_met": true,
-          "conditions": {
-            "above_upper_band": false,
-            "bullish_candle": false,
-            "volume_qualified": false,
-            "bandwidth_expanding": false,
-            "buy_signal": false
-          }
-        },
-        "message": "技術面偏弱"
-      },
-      "valuation": {
-        "valuation_date": "2026-12-07",
-        "stock_name": "台中銀",
-        "close_price": 15.7,
-        "pe_ratio": 10.61,
-        "pb_ratio": 1.05,
-        "dividend_yield": 6.75,
-        "dividend_year": 114,
-        "financial_period": "115/3",
-        "data_available": true,
-        "message": ""
-      },
-      "chip_score": 7.6,
-      "chip_score_details": {
-        "foreign": {
-          "score": 0.0,
-          "max_score": 7.0,
-          "daily_signal": -1,
-          "5d_signal": -1,
-          "20d_signal": -1,
-          "consecutive_days": 7,
-          "trend": "賣超"
-        },
-        "trust": {
-          "score": 7.0,
+          "score": 3.85,
           "max_score": 7.0,
           "daily_signal": 1,
           "5d_signal": 1,
-          "20d_signal": 1,
-          "consecutive_days": 5,
+          "20d_signal": -1,
+          "consecutive_days": 1,
+          "trend": "買超"
+        },
+        "trust": {
+          "score": 3.85,
+          "max_score": 7.0,
+          "daily_signal": 1,
+          "5d_signal": 1,
+          "20d_signal": -1,
+          "consecutive_days": 1,
           "trend": "買超"
         },
         "dealer": {
-          "score": 0.6,
+          "score": 6.0,
           "max_score": 6.0,
-          "daily_signal": 0,
-          "5d_signal": -1,
-          "20d_signal": -1,
-          "consecutive_days": 0,
-          "trend": "持平"
+          "daily_signal": 1,
+          "5d_signal": 1,
+          "20d_signal": 1,
+          "consecutive_days": 1,
+          "trend": "買超"
         }
       },
       "score_breakdown": {
         "fundamental": 0.0,
-        "chip": 7.6,
-        "technical": 16.0
+        "chip": 13.7,
+        "technical": 24.0
       },
-      "score": 23.6,
-      "status": "🔴 弱勢",
+      "score": 37.7,
+      "status": "🟠 偏弱",
       "data_quality": {
         "complete": true,
         "data_complete": true,
@@ -1978,111 +1760,111 @@
     },
     {
       "stock_id": "2834",
-      "analysis_date": "2026-12-08",
+      "analysis_date": "2026-12-09",
       "revenue": {
-        "score": 8,
-        "latest_yoy": 1.3407502496077583,
+        "score": 15,
+        "latest_yoy": 16.409635173243807,
         "trend": "未連續增加",
-        "latest_revenue": 2927260000.0,
-        "latest_revenue_month": "2026-10",
+        "latest_revenue": 2945286000.0,
+        "latest_revenue_month": "2026-11",
         "message": "營收年增率為正",
         "data_available": true
       },
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 15.44,
-        "change_periods": -0.120000000000001,
-        "latest_date": "2026-12-07",
+        "latest_percent": 15.39,
+        "change_periods": -0.16000000000000014,
+        "latest_date": "2026-12-08",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
       "institutional": {
         "data_available": true,
-        "latest_date": "2026-12-07",
+        "latest_date": "2026-12-08",
         "foreign": {
-          "latest_net_shares": -8359300,
-          "latest_net_lots": -8359.3,
-          "net_5d_shares": -22518799,
-          "net_5d_lots": -22518.8,
-          "net_20d_shares": -57616098,
-          "net_20d_lots": -57616.1,
-          "consecutive_days": 9,
+          "latest_net_shares": -4447425,
+          "latest_net_lots": -4447.4,
+          "net_5d_shares": -20249504,
+          "net_5d_lots": -20249.5,
+          "net_20d_shares": -48021125,
+          "net_20d_lots": -48021.1,
+          "consecutive_days": 10,
           "trend": "賣超"
         },
         "trust": {
           "latest_net_shares": 0,
           "latest_net_lots": 0.0,
-          "net_5d_shares": -43000,
-          "net_5d_lots": -43.0,
+          "net_5d_shares": -13000,
+          "net_5d_lots": -13.0,
           "net_20d_shares": 43160,
           "net_20d_lots": 43.2,
           "consecutive_days": 0,
           "trend": "持平"
         },
         "dealer": {
-          "latest_net_shares": -43562,
-          "latest_net_lots": -43.6,
-          "net_5d_shares": -334046,
-          "net_5d_lots": -334.0,
-          "net_20d_shares": 569518,
-          "net_20d_lots": 569.5,
-          "consecutive_days": 2,
+          "latest_net_shares": -32533,
+          "latest_net_lots": -32.5,
+          "net_5d_shares": -178492,
+          "net_5d_lots": -178.5,
+          "net_20d_shares": 1084867,
+          "net_20d_lots": 1084.9,
+          "consecutive_days": 3,
           "trend": "賣超"
         },
         "summary": "三大法人方向分歧",
         "message": "分析完成"
       },
       "technical": {
-        "score": 9,
+        "score": 7,
         "data_available": true,
-        "latest_date": "2026-12-07",
-        "latest_close": 16.2,
+        "latest_date": "2026-12-08",
+        "latest_close": 16.15,
         "ma": {
-          "ma5": 16.43,
-          "ma10": 16.46,
-          "ma20": 16.78,
-          "ma60": 17.48,
+          "ma5": 16.37,
+          "ma10": 16.4,
+          "ma20": 16.72,
+          "ma60": 17.46,
           "trend": "中期偏弱",
           "score": 2
         },
         "rsi": {
-          "value": 35.17,
+          "value": 34.39,
           "signal": "偏弱",
           "score": 2
         },
         "macd": {
-          "dif": -0.3112,
-          "dea": -0.3023,
-          "histogram": -0.0089,
+          "dif": -0.3195,
+          "dea": -0.3058,
+          "histogram": -0.0137,
           "signal": "空方",
           "score": 1
         },
         "kd": {
-          "k": 35.18,
-          "d": 39.62,
+          "k": 26.23,
+          "d": 35.16,
           "signal": "偏弱",
           "score": 1
         },
         "volume": {
-          "today": 17636173.0,
-          "avg5": 14078901.2,
-          "ratio": 1.25,
-          "signal": "量增",
-          "score": 3
+          "today": 9912522.0,
+          "avg5": 12949484.4,
+          "ratio": 0.77,
+          "signal": "量縮",
+          "score": 1
         },
         "breakout": {
           "high20": 17.75,
           "low20": 15.85,
-          "distance_to_high20_percent": -8.73,
-          "distance_to_low20_percent": 2.21,
-          "signal": "20日區間內"
+          "distance_to_high20_percent": -9.01,
+          "distance_to_low20_percent": 1.89,
+          "signal": "接近20日低點"
         },
         "breakout_strategy": {
           "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 16.5,
-          "latest_low": 16.2,
+          "latest_date": "2026-12-08",
+          "latest_high": 16.3,
+          "latest_low": 16.1,
           "status": "inactive",
           "signal": "none",
           "message": "目前未符合盤整或突破條件",
@@ -2090,42 +1872,42 @@
             "period": 20,
             "std_multiplier": 2.0,
             "std_method": "population",
-            "middle": 16.7775,
-            "upper": 17.7752,
-            "lower": 15.7798,
-            "bandwidth": 11.8937,
-            "previous_bandwidth": 11.7672,
+            "middle": 16.7225,
+            "upper": 17.7312,
+            "lower": 15.7138,
+            "bandwidth": 12.064,
+            "previous_bandwidth": 11.8937,
             "bandwidth_expanding": true
           },
           "contraction": {
             "lookback": 120,
             "percentile": 20.0,
             "threshold": 5.1682,
-            "current_bandwidth": 11.8937,
+            "current_bandwidth": 12.064,
             "is_contracted": false
           },
           "sideways": {
             "observation_days": 20,
-            "range_percent": 11.286,
+            "range_percent": 11.3247,
             "threshold_percent": 10.0,
             "is_sideways": false
           },
           "volume": {
-            "today": 17636173.0,
-            "previous_avg20": 25070449.3,
-            "ratio": 0.7035,
+            "today": 9912522.0,
+            "previous_avg20": 24380032.6,
+            "ratio": 0.4066,
             "required_multiple": 1.5,
             "qualified": false
           },
           "candle": {
-            "open": 16.5,
-            "close": 16.2,
+            "open": 16.2,
+            "close": 16.15,
             "bullish": false
           },
           "kd_golden_cross": {
             "occurred": false,
-            "k": 35.18,
-            "d": 39.62
+            "k": 26.23,
+            "d": 35.16
           },
           "stop_condition_met": true,
           "conditions": {
@@ -2139,12 +1921,12 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-07",
+        "valuation_date": "2026-12-08",
         "stock_name": "臺企銀",
-        "close_price": 16.2,
-        "pe_ratio": 12.09,
+        "close_price": 16.15,
+        "pe_ratio": 12.05,
         "pb_ratio": 1.06,
-        "dividend_yield": 6.17,
+        "dividend_yield": 6.19,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -2158,7 +1940,7 @@
           "daily_signal": -1,
           "5d_signal": -1,
           "20d_signal": -1,
-          "consecutive_days": 9,
+          "consecutive_days": 10,
           "trend": "賣超"
         },
         "trust": {
@@ -2171,21 +1953,457 @@
           "trend": "持平"
         },
         "dealer": {
-          "score": 2.67,
+          "score": 2.64,
           "max_score": 6.0,
           "daily_signal": -1,
           "5d_signal": -1,
           "20d_signal": 1,
-          "consecutive_days": 2,
+          "consecutive_days": 3,
           "trend": "賣超"
         }
       },
       "score_breakdown": {
-        "fundamental": 8.0,
+        "fundamental": 15.0,
         "chip": 6.5,
-        "technical": 9.0
+        "technical": 7.0
       },
-      "score": 23.5,
+      "score": 28.5,
+      "status": "🔴 弱勢",
+      "data_quality": {
+        "complete": true,
+        "data_complete": true,
+        "score_complete": true,
+        "missing_items": []
+      }
+    },
+    {
+      "stock_id": "2812",
+      "analysis_date": "2026-12-09",
+      "revenue": {
+        "score": 0,
+        "latest_yoy": -15.125297039199747,
+        "trend": "未連續增加",
+        "latest_revenue": 1530829000.0,
+        "latest_revenue_month": "2026-10",
+        "message": "營收年增率為負",
+        "data_available": true
+      },
+      "foreign_holding": {
+        "score": 0,
+        "trend": "整體減少",
+        "latest_percent": 7.89,
+        "change_periods": -0.1200000000000001,
+        "latest_date": "2026-12-08",
+        "message": "最近 4 期外資持股比例整體減少",
+        "data_available": true
+      },
+      "institutional": {
+        "data_available": true,
+        "latest_date": "2026-12-08",
+        "foreign": {
+          "latest_net_shares": -94326,
+          "latest_net_lots": -94.3,
+          "net_5d_shares": -12411906,
+          "net_5d_lots": -12411.9,
+          "net_20d_shares": -25638959,
+          "net_20d_lots": -25639.0,
+          "consecutive_days": 8,
+          "trend": "賣超"
+        },
+        "trust": {
+          "latest_net_shares": 0,
+          "latest_net_lots": 0.0,
+          "net_5d_shares": 1667000,
+          "net_5d_lots": 1667.0,
+          "net_20d_shares": 2132116,
+          "net_20d_lots": 2132.1,
+          "consecutive_days": 0,
+          "trend": "持平"
+        },
+        "dealer": {
+          "latest_net_shares": -15000,
+          "latest_net_lots": -15.0,
+          "net_5d_shares": -88886,
+          "net_5d_lots": -88.9,
+          "net_20d_shares": 76105,
+          "net_20d_lots": 76.1,
+          "consecutive_days": 1,
+          "trend": "賣超"
+        },
+        "summary": "三大法人方向分歧",
+        "message": "分析完成"
+      },
+      "technical": {
+        "score": 14,
+        "data_available": true,
+        "latest_date": "2026-12-08",
+        "latest_close": 15.9,
+        "ma": {
+          "ma5": 15.9,
+          "ma10": 15.98,
+          "ma20": 16.37,
+          "ma60": 17.93,
+          "trend": "中期偏弱",
+          "score": 2
+        },
+        "rsi": {
+          "value": 36.83,
+          "signal": "偏弱",
+          "score": 2
+        },
+        "macd": {
+          "dif": -0.5445,
+          "dea": -0.5784,
+          "histogram": 0.0338,
+          "signal": "多方",
+          "score": 8
+        },
+        "kd": {
+          "k": 23.73,
+          "d": 25.12,
+          "signal": "偏弱",
+          "score": 1
+        },
+        "volume": {
+          "today": 4336367.0,
+          "avg5": 7584665.0,
+          "ratio": 0.57,
+          "signal": "量縮",
+          "score": 1
+        },
+        "breakout": {
+          "high20": 17.65,
+          "low20": 15.5,
+          "distance_to_high20_percent": -9.92,
+          "distance_to_low20_percent": 2.58,
+          "signal": "20日區間內"
+        },
+        "breakout_strategy": {
+          "data_available": true,
+          "latest_date": "2026-12-08",
+          "latest_high": 15.95,
+          "latest_low": 15.65,
+          "status": "inactive",
+          "signal": "none",
+          "message": "目前未符合盤整或突破條件",
+          "bollinger": {
+            "period": 20,
+            "std_multiplier": 2.0,
+            "std_method": "population",
+            "middle": 16.3725,
+            "upper": 17.5785,
+            "lower": 15.1665,
+            "bandwidth": 14.7322,
+            "previous_bandwidth": 14.9127,
+            "bandwidth_expanding": false
+          },
+          "contraction": {
+            "lookback": 120,
+            "percentile": 20.0,
+            "threshold": 4.526,
+            "current_bandwidth": 14.7322,
+            "is_contracted": false
+          },
+          "sideways": {
+            "observation_days": 20,
+            "range_percent": 13.0838,
+            "threshold_percent": 10.0,
+            "is_sideways": false
+          },
+          "volume": {
+            "today": 4336367.0,
+            "previous_avg20": 12442761.15,
+            "ratio": 0.3485,
+            "required_multiple": 1.5,
+            "qualified": false
+          },
+          "candle": {
+            "open": 15.75,
+            "close": 15.9,
+            "bullish": true
+          },
+          "kd_golden_cross": {
+            "occurred": false,
+            "k": 23.73,
+            "d": 25.12
+          },
+          "stop_condition_met": true,
+          "conditions": {
+            "above_upper_band": false,
+            "bullish_candle": true,
+            "volume_qualified": false,
+            "bandwidth_expanding": false,
+            "buy_signal": false
+          }
+        },
+        "message": "技術面偏弱"
+      },
+      "valuation": {
+        "valuation_date": "2026-12-08",
+        "stock_name": "台中銀",
+        "close_price": 15.9,
+        "pe_ratio": 10.74,
+        "pb_ratio": 1.06,
+        "dividend_yield": 6.67,
+        "dividend_year": 114,
+        "financial_period": "115/3",
+        "data_available": true,
+        "message": ""
+      },
+      "chip_score": 9.0,
+      "chip_score_details": {
+        "foreign": {
+          "score": 0.0,
+          "max_score": 7.0,
+          "daily_signal": -1,
+          "5d_signal": -1,
+          "20d_signal": -1,
+          "consecutive_days": 8,
+          "trend": "賣超"
+        },
+        "trust": {
+          "score": 6.3,
+          "max_score": 7.0,
+          "daily_signal": 0,
+          "5d_signal": 1,
+          "20d_signal": 1,
+          "consecutive_days": 0,
+          "trend": "持平"
+        },
+        "dealer": {
+          "score": 2.7,
+          "max_score": 6.0,
+          "daily_signal": -1,
+          "5d_signal": -1,
+          "20d_signal": 1,
+          "consecutive_days": 1,
+          "trend": "賣超"
+        }
+      },
+      "score_breakdown": {
+        "fundamental": 0.0,
+        "chip": 9.0,
+        "technical": 14.0
+      },
+      "score": 23.0,
+      "status": "🔴 弱勢",
+      "data_quality": {
+        "complete": true,
+        "data_complete": true,
+        "score_complete": true,
+        "missing_items": []
+      }
+    },
+    {
+      "stock_id": "1102",
+      "analysis_date": "2026-12-09",
+      "revenue": {
+        "score": 0,
+        "latest_yoy": -6.903678504686994,
+        "trend": "未連續增加",
+        "latest_revenue": 5430557000.0,
+        "latest_revenue_month": "2026-10",
+        "message": "營收年增率為負",
+        "data_available": true
+      },
+      "foreign_holding": {
+        "score": 0,
+        "trend": "整體減少",
+        "latest_percent": 14.47,
+        "change_periods": -0.1399999999999988,
+        "latest_date": "2026-12-08",
+        "message": "最近 4 期外資持股比例整體減少",
+        "data_available": true
+      },
+      "institutional": {
+        "data_available": true,
+        "latest_date": "2026-12-08",
+        "foreign": {
+          "latest_net_shares": -2264249,
+          "latest_net_lots": -2264.2,
+          "net_5d_shares": -6272100,
+          "net_5d_lots": -6272.1,
+          "net_20d_shares": -38340596,
+          "net_20d_lots": -38340.6,
+          "consecutive_days": 3,
+          "trend": "賣超"
+        },
+        "trust": {
+          "latest_net_shares": -67100,
+          "latest_net_lots": -67.1,
+          "net_5d_shares": -420438,
+          "net_5d_lots": -420.4,
+          "net_20d_shares": 2235969,
+          "net_20d_lots": 2236.0,
+          "consecutive_days": 7,
+          "trend": "賣超"
+        },
+        "dealer": {
+          "latest_net_shares": 193642,
+          "latest_net_lots": 193.6,
+          "net_5d_shares": 770759,
+          "net_5d_lots": 770.8,
+          "net_20d_shares": 5982509,
+          "net_20d_lots": 5982.5,
+          "consecutive_days": 2,
+          "trend": "買超"
+        },
+        "summary": "三大法人方向分歧",
+        "message": "分析完成"
+      },
+      "technical": {
+        "score": 10,
+        "data_available": true,
+        "latest_date": "2026-12-08",
+        "latest_close": 31.95,
+        "ma": {
+          "ma5": 32.31,
+          "ma10": 32.63,
+          "ma20": 33.55,
+          "ma60": 35.52,
+          "trend": "中期偏弱",
+          "score": 2
+        },
+        "rsi": {
+          "value": 28.45,
+          "signal": "超賣",
+          "score": 3
+        },
+        "macd": {
+          "dif": -1.0646,
+          "dea": -0.999,
+          "histogram": -0.0657,
+          "signal": "空方",
+          "score": 1
+        },
+        "kd": {
+          "k": 7.92,
+          "d": 15.15,
+          "signal": "偏弱",
+          "score": 1
+        },
+        "volume": {
+          "today": 8453592.0,
+          "avg5": 6753239.2,
+          "ratio": 1.25,
+          "signal": "量增",
+          "score": 3
+        },
+        "breakout": {
+          "high20": 36.75,
+          "low20": 32.0,
+          "distance_to_high20_percent": -13.06,
+          "distance_to_low20_percent": -0.16,
+          "signal": "跌破20日低點"
+        },
+        "breakout_strategy": {
+          "data_available": true,
+          "latest_date": "2026-12-08",
+          "latest_high": 32.3,
+          "latest_low": 31.95,
+          "status": "inactive",
+          "signal": "none",
+          "message": "目前未符合盤整或突破條件",
+          "bollinger": {
+            "period": 20,
+            "std_multiplier": 2.0,
+            "std_method": "population",
+            "middle": 33.55,
+            "upper": 36.3788,
+            "lower": 30.7212,
+            "bandwidth": 16.8631,
+            "previous_bandwidth": 17.8927,
+            "bandwidth_expanding": false
+          },
+          "contraction": {
+            "lookback": 120,
+            "percentile": 20.0,
+            "threshold": 5.629,
+            "current_bandwidth": 16.8631,
+            "is_contracted": false
+          },
+          "sideways": {
+            "observation_days": 20,
+            "range_percent": 14.0605,
+            "threshold_percent": 10.0,
+            "is_sideways": false
+          },
+          "volume": {
+            "today": 8453592.0,
+            "previous_avg20": 7817647.35,
+            "ratio": 1.0813,
+            "required_multiple": 1.5,
+            "qualified": false
+          },
+          "candle": {
+            "open": 32.1,
+            "close": 31.95,
+            "bullish": false
+          },
+          "kd_golden_cross": {
+            "occurred": false,
+            "k": 7.92,
+            "d": 15.15
+          },
+          "stop_condition_met": true,
+          "conditions": {
+            "above_upper_band": false,
+            "bullish_candle": false,
+            "volume_qualified": false,
+            "bandwidth_expanding": false,
+            "buy_signal": false
+          }
+        },
+        "message": "技術面弱勢"
+      },
+      "valuation": {
+        "valuation_date": "2026-12-08",
+        "stock_name": "亞泥",
+        "close_price": 31.95,
+        "pe_ratio": 9.89,
+        "pb_ratio": 0.6,
+        "dividend_yield": 7.2,
+        "dividend_year": 114,
+        "financial_period": "115/3",
+        "data_available": true,
+        "message": ""
+      },
+      "chip_score": 9.0,
+      "chip_score_details": {
+        "foreign": {
+          "score": 0.0,
+          "max_score": 7.0,
+          "daily_signal": -1,
+          "5d_signal": -1,
+          "20d_signal": -1,
+          "consecutive_days": 3,
+          "trend": "賣超"
+        },
+        "trust": {
+          "score": 2.98,
+          "max_score": 7.0,
+          "daily_signal": -1,
+          "5d_signal": -1,
+          "20d_signal": 1,
+          "consecutive_days": 7,
+          "trend": "賣超"
+        },
+        "dealer": {
+          "score": 6.0,
+          "max_score": 6.0,
+          "daily_signal": 1,
+          "5d_signal": 1,
+          "20d_signal": 1,
+          "consecutive_days": 2,
+          "trend": "買超"
+        }
+      },
+      "score_breakdown": {
+        "fundamental": 0.0,
+        "chip": 9.0,
+        "technical": 10.0
+      },
+      "score": 19.0,
       "status": "🔴 弱勢",
       "data_quality": {
         "complete": true,
@@ -2196,7 +2414,7 @@
     },
     {
       "stock_id": "2881",
-      "analysis_date": "2026-12-08",
+      "analysis_date": "2026-12-09",
       "revenue": {
         "score": 0,
         "latest_yoy": -74.47574270571255,
@@ -2209,43 +2427,43 @@
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 18.63,
-        "change_periods": -0.14000000000000057,
-        "latest_date": "2026-12-07",
+        "latest_percent": 18.62,
+        "change_periods": -0.08999999999999986,
+        "latest_date": "2026-12-08",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
       "institutional": {
         "data_available": true,
-        "latest_date": "2026-12-07",
+        "latest_date": "2026-12-08",
         "foreign": {
-          "latest_net_shares": -4816950,
-          "latest_net_lots": -4816.9,
-          "net_5d_shares": -7513827,
-          "net_5d_lots": -7513.8,
-          "net_20d_shares": -19975198,
-          "net_20d_lots": -19975.2,
-          "consecutive_days": 3,
+          "latest_net_shares": -1638711,
+          "latest_net_lots": -1638.7,
+          "net_5d_shares": -15925498,
+          "net_5d_lots": -15925.5,
+          "net_20d_shares": -21806933,
+          "net_20d_lots": -21806.9,
+          "consecutive_days": 4,
           "trend": "賣超"
         },
         "trust": {
-          "latest_net_shares": 2926000,
-          "latest_net_lots": 2926.0,
-          "net_5d_shares": 2407140,
-          "net_5d_lots": 2407.1,
-          "net_20d_shares": 19349609,
-          "net_20d_lots": 19349.6,
-          "consecutive_days": 3,
+          "latest_net_shares": 139977,
+          "latest_net_lots": 140.0,
+          "net_5d_shares": 8582207,
+          "net_5d_lots": 8582.2,
+          "net_20d_shares": 19482586,
+          "net_20d_lots": 19482.6,
+          "consecutive_days": 4,
           "trend": "買超"
         },
         "dealer": {
-          "latest_net_shares": 132846,
-          "latest_net_lots": 132.8,
-          "net_5d_shares": -234062,
-          "net_5d_lots": -234.1,
-          "net_20d_shares": 5886172,
-          "net_20d_lots": 5886.2,
-          "consecutive_days": 1,
+          "latest_net_shares": 363644,
+          "latest_net_lots": 363.6,
+          "net_5d_shares": -133979,
+          "net_5d_lots": -134.0,
+          "net_20d_shares": 6502792,
+          "net_20d_lots": 6502.8,
+          "consecutive_days": 2,
           "trend": "買超"
         },
         "summary": "三大法人方向分歧",
@@ -2254,38 +2472,38 @@
       "technical": {
         "score": 8,
         "data_available": true,
-        "latest_date": "2026-12-07",
+        "latest_date": "2026-12-08",
         "latest_close": 125.5,
         "ma": {
-          "ma5": 134.1,
-          "ma10": 136.6,
-          "ma20": 143.28,
-          "ma60": 150.82,
+          "ma5": 131.1,
+          "ma10": 134.8,
+          "ma20": 141.9,
+          "ma60": 150.43,
           "trend": "中期偏弱",
           "score": 2
         },
         "rsi": {
-          "value": 32.88,
+          "value": 32.9,
           "signal": "偏弱",
           "score": 2
         },
         "macd": {
-          "dif": -5.8081,
-          "dea": -4.4735,
-          "histogram": -1.3345,
+          "dif": -6.3118,
+          "dea": -4.8408,
+          "histogram": -1.471,
           "signal": "空方",
           "score": 1
         },
         "kd": {
-          "k": 26.45,
-          "d": 39.74,
+          "k": 19.34,
+          "d": 32.94,
           "signal": "偏弱",
           "score": 1
         },
         "volume": {
-          "today": 17414527.0,
-          "avg5": 21256447.2,
-          "ratio": 0.82,
+          "today": 17032491.0,
+          "avg5": 19788800.4,
+          "ratio": 0.86,
           "signal": "量能正常",
           "score": 2
         },
@@ -2298,9 +2516,9 @@
         },
         "breakout_strategy": {
           "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 129.0,
-          "latest_low": 125.5,
+          "latest_date": "2026-12-08",
+          "latest_high": 127.0,
+          "latest_low": 124.5,
           "status": "inactive",
           "signal": "none",
           "message": "目前未符合盤整或突破條件",
@@ -2308,42 +2526,42 @@
             "period": 20,
             "std_multiplier": 2.0,
             "std_method": "population",
-            "middle": 143.275,
-            "upper": 163.5345,
-            "lower": 123.0155,
-            "bandwidth": 28.2806,
-            "previous_bandwidth": 26.2413,
+            "middle": 141.9,
+            "upper": 163.0462,
+            "lower": 120.7538,
+            "bandwidth": 29.8043,
+            "previous_bandwidth": 28.2806,
             "bandwidth_expanding": true
           },
           "contraction": {
             "lookback": 120,
             "percentile": 20.0,
             "threshold": 7.8153,
-            "current_bandwidth": 28.2806,
+            "current_bandwidth": 29.8043,
             "is_contracted": false
           },
           "sideways": {
             "observation_days": 20,
-            "range_percent": 26.6114,
+            "range_percent": 26.8714,
             "threshold_percent": 10.0,
             "is_sideways": false
           },
           "volume": {
-            "today": 17414527.0,
-            "previous_avg20": 27365970.65,
-            "ratio": 0.6364,
+            "today": 17032491.0,
+            "previous_avg20": 27014778.65,
+            "ratio": 0.6305,
             "required_multiple": 1.5,
             "qualified": false
           },
           "candle": {
-            "open": 128.5,
+            "open": 127.0,
             "close": 125.5,
             "bullish": false
           },
           "kd_golden_cross": {
             "occurred": false,
-            "k": 26.45,
-            "d": 39.74
+            "k": 19.34,
+            "d": 32.94
           },
           "stop_condition_met": true,
           "conditions": {
@@ -2357,7 +2575,7 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-07",
+        "valuation_date": "2026-12-08",
         "stock_name": "富邦金",
         "close_price": 125.5,
         "pe_ratio": 12.45,
@@ -2376,7 +2594,7 @@
           "daily_signal": -1,
           "5d_signal": -1,
           "20d_signal": -1,
-          "consecutive_days": 3,
+          "consecutive_days": 4,
           "trend": "賣超"
         },
         "trust": {
@@ -2385,16 +2603,16 @@
           "daily_signal": 1,
           "5d_signal": 1,
           "20d_signal": 1,
-          "consecutive_days": 3,
+          "consecutive_days": 4,
           "trend": "買超"
         },
         "dealer": {
-          "score": 3.9,
+          "score": 3.93,
           "max_score": 6.0,
           "daily_signal": 1,
           "5d_signal": -1,
           "20d_signal": 1,
-          "consecutive_days": 1,
+          "consecutive_days": 2,
           "trend": "買超"
         }
       },
@@ -2413,226 +2631,8 @@
       }
     },
     {
-      "stock_id": "1102",
-      "analysis_date": "2026-12-08",
-      "revenue": {
-        "score": 0,
-        "latest_yoy": -6.903678504686994,
-        "trend": "未連續增加",
-        "latest_revenue": 5430557000.0,
-        "latest_revenue_month": "2026-10",
-        "message": "營收年增率為負",
-        "data_available": true
-      },
-      "foreign_holding": {
-        "score": 0,
-        "trend": "整體減少",
-        "latest_percent": 14.57,
-        "change_periods": -0.02999999999999936,
-        "latest_date": "2026-12-07",
-        "message": "最近 4 期外資持股比例整體減少",
-        "data_available": true
-      },
-      "institutional": {
-        "data_available": true,
-        "latest_date": "2026-12-07",
-        "foreign": {
-          "latest_net_shares": -861315,
-          "latest_net_lots": -861.3,
-          "net_5d_shares": -5779494,
-          "net_5d_lots": -5779.5,
-          "net_20d_shares": -36492445,
-          "net_20d_lots": -36492.4,
-          "consecutive_days": 2,
-          "trend": "賣超"
-        },
-        "trust": {
-          "latest_net_shares": -75000,
-          "latest_net_lots": -75.0,
-          "net_5d_shares": -604429,
-          "net_5d_lots": -604.4,
-          "net_20d_shares": 2309069,
-          "net_20d_lots": 2309.1,
-          "consecutive_days": 6,
-          "trend": "賣超"
-        },
-        "dealer": {
-          "latest_net_shares": 330022,
-          "latest_net_lots": 330.0,
-          "net_5d_shares": 580862,
-          "net_5d_lots": 580.9,
-          "net_20d_shares": 5752815,
-          "net_20d_lots": 5752.8,
-          "consecutive_days": 1,
-          "trend": "買超"
-        },
-        "summary": "三大法人方向分歧",
-        "message": "分析完成"
-      },
-      "technical": {
-        "score": 9,
-        "data_available": true,
-        "latest_date": "2026-12-07",
-        "latest_close": 32.1,
-        "ma": {
-          "ma5": 32.47,
-          "ma10": 32.8,
-          "ma20": 33.78,
-          "ma60": 35.58,
-          "trend": "中期偏弱",
-          "score": 2
-        },
-        "rsi": {
-          "value": 29.34,
-          "signal": "超賣",
-          "score": 3
-        },
-        "macd": {
-          "dif": -1.0588,
-          "dea": -0.9825,
-          "histogram": -0.0763,
-          "signal": "空方",
-          "score": 1
-        },
-        "kd": {
-          "k": 11.89,
-          "d": 18.76,
-          "signal": "偏弱",
-          "score": 1
-        },
-        "volume": {
-          "today": 6197976.0,
-          "avg5": 6170632.2,
-          "ratio": 1.0,
-          "signal": "量能正常",
-          "score": 2
-        },
-        "breakout": {
-          "high20": 37.25,
-          "low20": 32.0,
-          "distance_to_high20_percent": -13.83,
-          "distance_to_low20_percent": 0.31,
-          "signal": "接近20日低點"
-        },
-        "breakout_strategy": {
-          "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 32.45,
-          "latest_low": 32.1,
-          "status": "inactive",
-          "signal": "none",
-          "message": "目前未符合盤整或突破條件",
-          "bollinger": {
-            "period": 20,
-            "std_multiplier": 2.0,
-            "std_method": "population",
-            "middle": 33.7825,
-            "upper": 36.8048,
-            "lower": 30.7602,
-            "bandwidth": 17.8927,
-            "previous_bandwidth": 18.7981,
-            "bandwidth_expanding": false
-          },
-          "contraction": {
-            "lookback": 120,
-            "percentile": 20.0,
-            "threshold": 5.629,
-            "current_bandwidth": 17.8927,
-            "is_contracted": false
-          },
-          "sideways": {
-            "observation_days": 20,
-            "range_percent": 15.4321,
-            "threshold_percent": 10.0,
-            "is_sideways": false
-          },
-          "volume": {
-            "today": 6197976.0,
-            "previous_avg20": 7830785.1,
-            "ratio": 0.7915,
-            "required_multiple": 1.5,
-            "qualified": false
-          },
-          "candle": {
-            "open": 32.4,
-            "close": 32.1,
-            "bullish": false
-          },
-          "kd_golden_cross": {
-            "occurred": false,
-            "k": 11.89,
-            "d": 18.76
-          },
-          "stop_condition_met": true,
-          "conditions": {
-            "above_upper_band": false,
-            "bullish_candle": false,
-            "volume_qualified": false,
-            "bandwidth_expanding": false,
-            "buy_signal": false
-          }
-        },
-        "message": "技術面弱勢"
-      },
-      "valuation": {
-        "valuation_date": "2026-12-07",
-        "stock_name": "亞泥",
-        "close_price": 32.1,
-        "pe_ratio": 9.94,
-        "pb_ratio": 0.61,
-        "dividend_yield": 7.17,
-        "dividend_year": 114,
-        "financial_period": "115/3",
-        "data_available": true,
-        "message": ""
-      },
-      "chip_score": 9.0,
-      "chip_score_details": {
-        "foreign": {
-          "score": 0.0,
-          "max_score": 7.0,
-          "daily_signal": -1,
-          "5d_signal": -1,
-          "20d_signal": -1,
-          "consecutive_days": 2,
-          "trend": "賣超"
-        },
-        "trust": {
-          "score": 2.98,
-          "max_score": 7.0,
-          "daily_signal": -1,
-          "5d_signal": -1,
-          "20d_signal": 1,
-          "consecutive_days": 6,
-          "trend": "賣超"
-        },
-        "dealer": {
-          "score": 6.0,
-          "max_score": 6.0,
-          "daily_signal": 1,
-          "5d_signal": 1,
-          "20d_signal": 1,
-          "consecutive_days": 1,
-          "trend": "買超"
-        }
-      },
-      "score_breakdown": {
-        "fundamental": 0.0,
-        "chip": 9.0,
-        "technical": 9.0
-      },
-      "score": 18.0,
-      "status": "🔴 弱勢",
-      "data_quality": {
-        "complete": true,
-        "data_complete": true,
-        "score_complete": true,
-        "missing_items": []
-      }
-    },
-    {
       "stock_id": "2883",
-      "analysis_date": "2026-12-08",
+      "analysis_date": "2026-12-09",
       "revenue": {
         "score": 0,
         "latest_yoy": -50.97002159105296,
@@ -2645,98 +2645,98 @@
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 29.16,
-        "change_periods": -0.16000000000000014,
-        "latest_date": "2026-12-07",
+        "latest_percent": 29.17,
+        "change_periods": -0.129999999999999,
+        "latest_date": "2026-12-08",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
       "institutional": {
         "data_available": true,
-        "latest_date": "2026-12-07",
+        "latest_date": "2026-12-08",
         "foreign": {
-          "latest_net_shares": -5693780,
-          "latest_net_lots": -5693.8,
-          "net_5d_shares": -40758607,
-          "net_5d_lots": -40758.6,
-          "net_20d_shares": -22882936,
-          "net_20d_lots": -22882.9,
-          "consecutive_days": 4,
-          "trend": "賣超"
-        },
-        "trust": {
-          "latest_net_shares": 4431000,
-          "latest_net_lots": 4431.0,
-          "net_5d_shares": 23440715,
-          "net_5d_lots": 23440.7,
-          "net_20d_shares": -3308474,
-          "net_20d_lots": -3308.5,
-          "consecutive_days": 4,
-          "trend": "買超"
-        },
-        "dealer": {
-          "latest_net_shares": 2004344,
-          "latest_net_lots": 2004.3,
-          "net_5d_shares": 1944890,
-          "net_5d_lots": 1944.9,
-          "net_20d_shares": 40274974,
-          "net_20d_lots": 40275.0,
+          "latest_net_shares": 1361821,
+          "latest_net_lots": 1361.8,
+          "net_5d_shares": -40939062,
+          "net_5d_lots": -40939.1,
+          "net_20d_shares": -19253044,
+          "net_20d_lots": -19253.0,
           "consecutive_days": 1,
           "trend": "買超"
         },
-        "summary": "三大法人方向分歧",
+        "trust": {
+          "latest_net_shares": 125479,
+          "latest_net_lots": 125.5,
+          "net_5d_shares": 26382479,
+          "net_5d_lots": 26382.5,
+          "net_20d_shares": -7080995,
+          "net_20d_lots": -7081.0,
+          "consecutive_days": 5,
+          "trend": "買超"
+        },
+        "dealer": {
+          "latest_net_shares": 1105348,
+          "latest_net_lots": 1105.3,
+          "net_5d_shares": 2951470,
+          "net_5d_lots": 2951.5,
+          "net_20d_shares": 40981871,
+          "net_20d_lots": 40981.9,
+          "consecutive_days": 2,
+          "trend": "買超"
+        },
+        "summary": "三大法人同步買超",
         "message": "分析完成"
       },
       "technical": {
         "score": 7,
         "data_available": true,
-        "latest_date": "2026-12-07",
-        "latest_close": 29.05,
+        "latest_date": "2026-12-08",
+        "latest_close": 29.25,
         "ma": {
-          "ma5": 30.09,
-          "ma10": 30.45,
-          "ma20": 32.05,
-          "ma60": 35.9,
+          "ma5": 29.8,
+          "ma10": 30.14,
+          "ma20": 31.75,
+          "ma60": 35.77,
           "trend": "中期偏弱",
           "score": 2
         },
         "rsi": {
-          "value": 34.02,
+          "value": 35.23,
           "signal": "偏弱",
           "score": 2
         },
         "macd": {
-          "dif": -1.6581,
-          "dea": -1.5752,
-          "histogram": -0.0829,
+          "dif": -1.6551,
+          "dea": -1.5911,
+          "histogram": -0.064,
           "signal": "空方",
           "score": 1
         },
         "kd": {
-          "k": 28.5,
-          "d": 35.76,
+          "k": 27.49,
+          "d": 33.0,
           "signal": "偏弱",
           "score": 1
         },
         "volume": {
-          "today": 29673920.0,
-          "avg5": 39197577.8,
-          "ratio": 0.76,
+          "today": 23825050.0,
+          "avg5": 36563501.4,
+          "ratio": 0.65,
           "signal": "量縮",
           "score": 1
         },
         "breakout": {
           "high20": 36.4,
           "low20": 28.1,
-          "distance_to_high20_percent": -20.19,
-          "distance_to_low20_percent": 3.38,
+          "distance_to_high20_percent": -19.64,
+          "distance_to_low20_percent": 4.09,
           "signal": "20日區間內"
         },
         "breakout_strategy": {
           "data_available": true,
-          "latest_date": "2026-12-07",
-          "latest_high": 29.5,
-          "latest_low": 28.65,
+          "latest_date": "2026-12-08",
+          "latest_high": 29.55,
+          "latest_low": 28.55,
           "status": "inactive",
           "signal": "none",
           "message": "目前未符合盤整或突破條件",
@@ -2744,84 +2744,84 @@
             "period": 20,
             "std_multiplier": 2.0,
             "std_method": "population",
-            "middle": 32.05,
-            "upper": 36.7523,
-            "lower": 27.3477,
-            "bandwidth": 29.3438,
-            "previous_bandwidth": 28.5278,
-            "bandwidth_expanding": true
+            "middle": 31.7525,
+            "upper": 36.3722,
+            "lower": 27.1328,
+            "bandwidth": 29.0981,
+            "previous_bandwidth": 29.3438,
+            "bandwidth_expanding": false
           },
           "contraction": {
             "lookback": 120,
             "percentile": 20.0,
             "threshold": 9.176,
-            "current_bandwidth": 29.3438,
+            "current_bandwidth": 29.0981,
             "is_contracted": false
           },
           "sideways": {
             "observation_days": 20,
-            "range_percent": 25.6767,
+            "range_percent": 25.897,
             "threshold_percent": 10.0,
             "is_sideways": false
           },
           "volume": {
-            "today": 29673920.0,
-            "previous_avg20": 48084257.65,
-            "ratio": 0.6171,
+            "today": 23825050.0,
+            "previous_avg20": 46797442.35,
+            "ratio": 0.5091,
             "required_multiple": 1.5,
             "qualified": false
           },
           "candle": {
-            "open": 29.5,
-            "close": 29.05,
-            "bullish": false
+            "open": 29.05,
+            "close": 29.25,
+            "bullish": true
           },
           "kd_golden_cross": {
             "occurred": false,
-            "k": 28.5,
-            "d": 35.76
+            "k": 27.49,
+            "d": 33.0
           },
           "stop_condition_met": true,
           "conditions": {
             "above_upper_band": false,
-            "bullish_candle": false,
+            "bullish_candle": true,
             "volume_qualified": false,
-            "bandwidth_expanding": true,
+            "bandwidth_expanding": false,
             "buy_signal": false
           }
         },
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-07",
+        "valuation_date": "2026-12-08",
         "stock_name": "凱基金",
-        "close_price": 29.05,
-        "pe_ratio": 10.8,
-        "pb_ratio": 1.07,
-        "dividend_yield": 3.44,
+        "close_price": 29.25,
+        "pe_ratio": 10.87,
+        "pb_ratio": 1.08,
+        "dividend_yield": 3.42,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
         "message": ""
       },
-      "chip_score": 9.9,
+      "chip_score": 11.4,
       "chip_score_details": {
         "foreign": {
-          "score": 0.0,
+          "score": 1.4,
           "max_score": 7.0,
-          "daily_signal": -1,
+          "daily_signal": 1,
           "5d_signal": -1,
           "20d_signal": -1,
-          "consecutive_days": 4,
-          "trend": "賣超"
+          "consecutive_days": 1,
+          "trend": "買超"
         },
         "trust": {
-          "score": 3.95,
+          "score": 3.99,
           "max_score": 7.0,
           "daily_signal": 1,
           "5d_signal": 1,
           "20d_signal": -1,
-          "consecutive_days": 4,
+          "consecutive_days": 5,
           "trend": "買超"
         },
         "dealer": {
@@ -2830,16 +2830,16 @@
           "daily_signal": 1,
           "5d_signal": 1,
           "20d_signal": 1,
-          "consecutive_days": 1,
+          "consecutive_days": 2,
           "trend": "買超"
         }
       },
       "score_breakdown": {
         "fundamental": 0.0,
-        "chip": 9.9,
+        "chip": 11.4,
         "technical": 7.0
       },
-      "score": 16.9,
+      "score": 18.4,
       "status": "🔴 弱勢",
       "data_quality": {
         "complete": true,
