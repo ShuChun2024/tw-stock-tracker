@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-12 14:30:17",
+  "update_time": "2026-12-13 13:11:08",
   "stock_count": 13,
   "complete_count": 12,
   "score_complete_count": 13,
@@ -14,7 +14,7 @@
   "stocks": [
     {
       "stock_id": "2603",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 25,
         "latest_yoy": 83.56642387402218,
@@ -83,14 +83,14 @@
           "score": 5
         },
         "rsi": {
-          "value": 46.79,
+          "value": 46.77,
           "signal": "中性偏弱",
           "score": 4
         },
         "macd": {
-          "dif": 1.5862,
-          "dea": 1.5128,
-          "histogram": 0.0733,
+          "dif": 1.5865,
+          "dea": 1.5133,
+          "histogram": 0.0732,
           "signal": "多方",
           "score": 8
         },
@@ -232,7 +232,7 @@
     },
     {
       "stock_id": "1410",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 40,
         "latest_yoy": 77.91103789126853,
@@ -294,14 +294,14 @@
         "latest_close": 21.3,
         "ma": {
           "ma5": 21.85,
-          "ma10": 22.6,
-          "ma20": 23.41,
+          "ma10": 22.61,
+          "ma20": 23.4,
           "ma60": 23.99,
           "trend": "中期偏弱",
           "score": 2
         },
         "rsi": {
-          "value": 32.11,
+          "value": 32.12,
           "signal": "偏弱",
           "score": 2
         },
@@ -450,7 +450,7 @@
     },
     {
       "stock_id": "6750",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 25,
         "latest_yoy": 49.32533733133433,
@@ -519,13 +519,13 @@
           "score": 2
         },
         "rsi": {
-          "value": 43.12,
+          "value": 43.05,
           "signal": "中性偏弱",
           "score": 4
         },
         "macd": {
-          "dif": -0.9924,
-          "dea": -1.1901,
+          "dif": -0.9925,
+          "dea": -1.1902,
           "histogram": 0.1977,
           "signal": "多方",
           "score": 8
@@ -670,7 +670,7 @@
     },
     {
       "stock_id": "6117",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 15,
         "latest_yoy": 19.360754612369078,
@@ -739,14 +739,14 @@
           "score": 5
         },
         "rsi": {
-          "value": 47.77,
+          "value": 47.78,
           "signal": "中性偏弱",
           "score": 4
         },
         "macd": {
-          "dif": 0.0755,
-          "dea": -0.9544,
-          "histogram": 1.0299,
+          "dif": 0.0756,
+          "dea": -0.9542,
+          "histogram": 1.0298,
           "signal": "多方",
           "score": 8
         },
@@ -888,7 +888,7 @@
     },
     {
       "stock_id": "2330",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 25,
         "latest_yoy": 63.52851303685409,
@@ -962,9 +962,9 @@
           "score": 2
         },
         "macd": {
-          "dif": -50.2123,
-          "dea": -39.6722,
-          "histogram": -10.5401,
+          "dif": -50.2144,
+          "dea": -39.6753,
+          "histogram": -10.5391,
           "signal": "空方",
           "score": 1
         },
@@ -1106,7 +1106,7 @@
     },
     {
       "stock_id": "2034",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 25,
         "latest_yoy": 63.12900366625036,
@@ -1168,20 +1168,20 @@
         "latest_close": 20.05,
         "ma": {
           "ma5": 20.88,
-          "ma10": 21.27,
+          "ma10": 21.26,
           "ma20": 21.3,
           "ma60": 22.47,
           "trend": "中期偏弱",
           "score": 2
         },
         "rsi": {
-          "value": 37.68,
+          "value": 37.69,
           "signal": "偏弱",
           "score": 2
         },
         "macd": {
           "dif": -0.4841,
-          "dea": -0.4223,
+          "dea": -0.4222,
           "histogram": -0.0619,
           "signal": "空方",
           "score": 1
@@ -1324,7 +1324,7 @@
     },
     {
       "stock_id": "1102",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 15,
         "latest_yoy": 10.539883934588223,
@@ -1400,7 +1400,7 @@
         "macd": {
           "dif": -1.041,
           "dea": -1.0236,
-          "histogram": -0.0174,
+          "histogram": -0.0173,
           "signal": "空方",
           "score": 1
         },
@@ -1542,7 +1542,7 @@
     },
     {
       "stock_id": "2834",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 15,
         "latest_yoy": 16.409635173243807,
@@ -1617,7 +1617,7 @@
         },
         "macd": {
           "dif": -0.336,
-          "dea": -0.316,
+          "dea": -0.3161,
           "histogram": -0.02,
           "signal": "空方",
           "score": 1
@@ -1760,7 +1760,7 @@
     },
     {
       "stock_id": "2377",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 0,
         "latest_yoy": -6.755396232361011,
@@ -1834,9 +1834,9 @@
           "score": 2
         },
         "macd": {
-          "dif": -5.1371,
-          "dea": -5.4083,
-          "histogram": 0.2712,
+          "dif": -5.1368,
+          "dea": -5.4079,
+          "histogram": 0.2711,
           "signal": "多方",
           "score": 8
         },
@@ -1978,7 +1978,7 @@
     },
     {
       "stock_id": "1101",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 8,
         "latest_yoy": 6.352390568546751,
@@ -2041,7 +2041,7 @@
         "ma": {
           "ma5": 24.17,
           "ma10": 24.64,
-          "ma20": 24.98,
+          "ma20": 24.99,
           "ma60": 25.88,
           "trend": "中期偏弱",
           "score": 2
@@ -2053,8 +2053,8 @@
         },
         "macd": {
           "dif": -0.6141,
-          "dea": -0.5074,
-          "histogram": -0.1067,
+          "dea": -0.5073,
+          "histogram": -0.1068,
           "signal": "空方",
           "score": 1
         },
@@ -2196,7 +2196,7 @@
     },
     {
       "stock_id": "2812",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 0,
         "latest_yoy": -34.6040549559294,
@@ -2414,7 +2414,7 @@
     },
     {
       "stock_id": "2881",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 0,
         "latest_yoy": -74.47574270571255,
@@ -2483,14 +2483,14 @@
           "score": 2
         },
         "rsi": {
-          "value": 28.36,
+          "value": 28.35,
           "signal": "超賣",
           "score": 3
         },
         "macd": {
-          "dif": -7.703,
-          "dea": -6.0409,
-          "histogram": -1.6621,
+          "dif": -7.7034,
+          "dea": -6.0414,
+          "histogram": -1.6619,
           "signal": "空方",
           "score": 1
         },
@@ -2632,7 +2632,7 @@
     },
     {
       "stock_id": "2883",
-      "analysis_date": "2026-12-12",
+      "analysis_date": "2026-12-13",
       "revenue": {
         "score": 0,
         "latest_yoy": -50.97002159105296,
@@ -2706,8 +2706,8 @@
           "score": 2
         },
         "macd": {
-          "dif": -1.6793,
-          "dea": -1.6291,
+          "dif": -1.6794,
+          "dea": -1.6292,
           "histogram": -0.0502,
           "signal": "空方",
           "score": 1
