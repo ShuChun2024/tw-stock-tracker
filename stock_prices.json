@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-15 15:34:18",
+  "update_time": "2026-12-16 12:44:19",
   "stock_count": 13,
   "failed_count": 0,
   "failed_stocks": [],
@@ -347,6 +347,13 @@
       "market": "ESB",
       "data": [
         {
+          "date": "2026-12-15",
+          "weekday": "二",
+          "close": 50.8,
+          "change": -1.29,
+          "change_percent": -2.48
+        },
+        {
           "date": "2026-12-14",
           "weekday": "一",
           "close": 52.09,
@@ -373,13 +380,6 @@
           "close": 52.35,
           "change": 0.72,
           "change_percent": 1.39
-        },
-        {
-          "date": "2026-12-08",
-          "weekday": "二",
-          "close": 51.63,
-          "change": 1.42,
-          "change_percent": 2.83
         }
       ]
     },
