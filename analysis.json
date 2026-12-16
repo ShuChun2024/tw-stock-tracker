@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-15 18:45:08",
+  "update_time": "2026-12-16 14:28:35",
   "stock_count": 13,
   "complete_count": 12,
   "score_complete_count": 13,
@@ -14,7 +14,7 @@
   "stocks": [
     {
       "stock_id": "1410",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 40,
         "latest_yoy": 77.91103789126853,
@@ -29,7 +29,7 @@
         "trend": "整體減少",
         "latest_percent": 19.24,
         "change_periods": -0.05000000000000071,
-        "latest_date": "2026-12-14",
+        "latest_date": "2026-12-15",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
@@ -88,7 +88,7 @@
           "score": 2
         },
         "macd": {
-          "dif": -0.8526,
+          "dif": -0.8525,
           "dea": -0.6119,
           "histogram": -0.2406,
           "signal": "空方",
@@ -175,11 +175,11 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "南染",
-        "close_price": 21.1,
-        "pe_ratio": 55.53,
-        "pb_ratio": 1.24,
+        "close_price": 21,
+        "pe_ratio": 55.26,
+        "pb_ratio": 1.23,
         "dividend_yield": 0.95,
         "dividend_year": 114,
         "financial_period": "115/3",
@@ -232,7 +232,7 @@
     },
     {
       "stock_id": "2603",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 25,
         "latest_yoy": 83.56642387402218,
@@ -245,9 +245,9 @@
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 31.38,
-        "change_periods": -0.41000000000000014,
-        "latest_date": "2026-12-14",
+        "latest_percent": 31.15,
+        "change_periods": -0.5300000000000011,
+        "latest_date": "2026-12-15",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
@@ -301,7 +301,7 @@
           "score": 5
         },
         "rsi": {
-          "value": 43.68,
+          "value": 43.67,
           "signal": "中性偏弱",
           "score": 4
         },
@@ -393,12 +393,12 @@
         "message": "技術面偏弱"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "長榮",
-        "close_price": 251.5,
-        "pe_ratio": 6.85,
-        "pb_ratio": 0.89,
-        "dividend_yield": 6.36,
+        "close_price": 247,
+        "pe_ratio": 6.73,
+        "pb_ratio": 0.88,
+        "dividend_yield": 6.48,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -450,7 +450,7 @@
     },
     {
       "stock_id": "6750",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 25,
         "latest_yoy": 49.32533733133433,
@@ -519,12 +519,12 @@
           "score": 2
         },
         "rsi": {
-          "value": 40.98,
+          "value": 41.0,
           "signal": "中性偏弱",
           "score": 4
         },
         "macd": {
-          "dif": -0.9319,
+          "dif": -0.9318,
           "dea": -1.0965,
           "histogram": 0.1647,
           "signal": "多方",
@@ -670,7 +670,7 @@
     },
     {
       "stock_id": "6117",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 15,
         "latest_yoy": 19.360754612369078,
@@ -681,12 +681,12 @@
         "data_available": true
       },
       "foreign_holding": {
-        "score": 0,
-        "trend": "整體減少",
-        "latest_percent": 1.17,
-        "change_periods": -0.08000000000000007,
-        "latest_date": "2026-12-14",
-        "message": "最近 4 期外資持股比例整體減少",
+        "score": 15,
+        "trend": "整體增加",
+        "latest_percent": 1.18,
+        "change_periods": 0.010000000000000009,
+        "latest_date": "2026-12-15",
+        "message": "最近 4 期外資持股比例整體增加",
         "data_available": true
       },
       "institutional": {
@@ -739,13 +739,13 @@
           "score": 2
         },
         "rsi": {
-          "value": 43.18,
+          "value": 43.17,
           "signal": "中性偏弱",
           "score": 4
         },
         "macd": {
-          "dif": -0.4678,
-          "dea": -0.7297,
+          "dif": -0.4679,
+          "dea": -0.7298,
           "histogram": 0.2619,
           "signal": "多方",
           "score": 8
@@ -831,12 +831,12 @@
         "message": "技術面偏弱"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "迎廣",
-        "close_price": 55.3,
-        "pe_ratio": 11.59,
-        "pb_ratio": 2.14,
-        "dividend_yield": 3.62,
+        "close_price": 53.7,
+        "pe_ratio": 11.26,
+        "pb_ratio": 2.08,
+        "dividend_yield": 3.72,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -888,7 +888,7 @@
     },
     {
       "stock_id": "2330",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 25,
         "latest_yoy": 63.52851303685409,
@@ -901,9 +901,9 @@
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 67.44,
-        "change_periods": -0.07000000000000739,
-        "latest_date": "2026-12-14",
+        "latest_percent": 67.39,
+        "change_periods": -0.09999999999999432,
+        "latest_date": "2026-12-15",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
@@ -921,12 +921,12 @@
           "trend": "賣超"
         },
         "trust": {
-          "latest_net_shares": -1144200,
-          "latest_net_lots": -1144.2,
-          "net_5d_shares": -1546988,
-          "net_5d_lots": -1547.0,
-          "net_20d_shares": 5103469,
-          "net_20d_lots": 5103.5,
+          "latest_net_shares": -1110874,
+          "latest_net_lots": -1110.9,
+          "net_5d_shares": -1513662,
+          "net_5d_lots": -1513.7,
+          "net_20d_shares": 5136795,
+          "net_20d_lots": 5136.8,
           "consecutive_days": 2,
           "trend": "賣超"
         },
@@ -957,14 +957,14 @@
           "score": 2
         },
         "rsi": {
-          "value": 35.6,
+          "value": 35.58,
           "signal": "偏弱",
           "score": 2
         },
         "macd": {
-          "dif": -62.0588,
-          "dea": -46.6003,
-          "histogram": -15.4585,
+          "dif": -62.0678,
+          "dea": -46.6136,
+          "histogram": -15.4542,
           "signal": "空方",
           "score": 1
         },
@@ -1049,12 +1049,12 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "台積電",
-        "close_price": 2050,
-        "pe_ratio": 20.87,
-        "pb_ratio": 7.6,
-        "dividend_yield": 1.07,
+        "close_price": 2000,
+        "pe_ratio": 20.36,
+        "pb_ratio": 7.41,
+        "dividend_yield": 1.1,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -1106,7 +1106,7 @@
     },
     {
       "stock_id": "1102",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 15,
         "latest_yoy": 10.539883934588223,
@@ -1117,12 +1117,12 @@
         "data_available": true
       },
       "foreign_holding": {
-        "score": 15,
-        "trend": "整體增加",
-        "latest_percent": 14.48,
-        "change_periods": 0.0600000000000005,
-        "latest_date": "2026-12-14",
-        "message": "最近 4 期外資持股比例整體增加",
+        "score": 0,
+        "trend": "整體減少",
+        "latest_percent": 14.46,
+        "change_periods": -0.009999999999999787,
+        "latest_date": "2026-12-15",
+        "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
       "institutional": {
@@ -1175,14 +1175,14 @@
           "score": 2
         },
         "rsi": {
-          "value": 32.96,
+          "value": 32.93,
           "signal": "偏弱",
           "score": 2
         },
         "macd": {
           "dif": -0.962,
-          "dea": -1.0073,
-          "histogram": 0.0453,
+          "dea": -1.0074,
+          "histogram": 0.0454,
           "signal": "多方",
           "score": 8
         },
@@ -1267,12 +1267,12 @@
         "message": "技術面偏弱"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "亞泥",
-        "close_price": 32,
-        "pe_ratio": 9.91,
+        "close_price": 31.9,
+        "pe_ratio": 9.88,
         "pb_ratio": 0.6,
-        "dividend_yield": 7.19,
+        "dividend_yield": 7.21,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -1324,7 +1324,7 @@
     },
     {
       "stock_id": "2034",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 25,
         "latest_yoy": 63.12900366625036,
@@ -1337,9 +1337,9 @@
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 9.73,
-        "change_periods": -0.10999999999999943,
-        "latest_date": "2026-12-14",
+        "latest_percent": 9.68,
+        "change_periods": -0.040000000000000924,
+        "latest_date": "2026-12-15",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
@@ -1485,12 +1485,12 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "允強",
-        "close_price": 19.8,
-        "pe_ratio": 47.14,
-        "pb_ratio": 1.08,
-        "dividend_yield": 5.05,
+        "close_price": 19.3,
+        "pe_ratio": 45.95,
+        "pb_ratio": 1.05,
+        "dividend_yield": 5.18,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -1542,7 +1542,7 @@
     },
     {
       "stock_id": "2834",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 15,
         "latest_yoy": 16.409635173243807,
@@ -1555,9 +1555,9 @@
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 15.26,
-        "change_periods": -0.09999999999999964,
-        "latest_date": "2026-12-14",
+        "latest_percent": 15.25,
+        "change_periods": -0.15000000000000036,
+        "latest_date": "2026-12-15",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
@@ -1611,7 +1611,7 @@
           "score": 2
         },
         "rsi": {
-          "value": 26.84,
+          "value": 26.86,
           "signal": "超賣",
           "score": 3
         },
@@ -1703,12 +1703,12 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "臺企銀",
-        "close_price": 15.75,
-        "pe_ratio": 11.75,
-        "pb_ratio": 1.03,
-        "dividend_yield": 6.35,
+        "close_price": 15.45,
+        "pe_ratio": 11.53,
+        "pb_ratio": 1.01,
+        "dividend_yield": 6.47,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -1760,7 +1760,7 @@
     },
     {
       "stock_id": "1101",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 8,
         "latest_yoy": 6.352390568546751,
@@ -1773,9 +1773,9 @@
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 13.48,
-        "change_periods": -0.23000000000000043,
-        "latest_date": "2026-12-14",
+        "latest_percent": 13.54,
+        "change_periods": -0.1700000000000017,
+        "latest_date": "2026-12-15",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
@@ -1829,14 +1829,14 @@
           "score": 2
         },
         "rsi": {
-          "value": 29.22,
+          "value": 29.21,
           "signal": "超賣",
           "score": 3
         },
         "macd": {
           "dif": -0.7225,
           "dea": -0.5743,
-          "histogram": -0.1482,
+          "histogram": -0.1483,
           "signal": "空方",
           "score": 1
         },
@@ -1921,12 +1921,12 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "台泥",
-        "close_price": 23.5,
-        "pe_ratio": 67.14,
-        "pb_ratio": 0.75,
-        "dividend_yield": 3.4,
+        "close_price": 23,
+        "pe_ratio": 65.71,
+        "pb_ratio": 0.74,
+        "dividend_yield": 3.48,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -1978,22 +1978,22 @@
     },
     {
       "stock_id": "2883",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 0,
-        "latest_yoy": -50.97002159105296,
+        "latest_yoy": -69.24083610289374,
         "trend": "未連續增加",
-        "latest_revenue": 5445037000.0,
-        "latest_revenue_month": "2026-10",
+        "latest_revenue": 3284645000.0,
+        "latest_revenue_month": "2026-11",
         "message": "營收年增率為負",
         "data_available": true
       },
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 28.98,
-        "change_periods": -0.08999999999999986,
-        "latest_date": "2026-12-14",
+        "latest_percent": 28.91,
+        "change_periods": -0.120000000000001,
+        "latest_date": "2026-12-15",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
@@ -2139,12 +2139,12 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "凱基金",
-        "close_price": 27.9,
-        "pe_ratio": 10.37,
-        "pb_ratio": 1.03,
-        "dividend_yield": 3.58,
+        "close_price": 26.95,
+        "pe_ratio": 10.02,
+        "pb_ratio": 0.99,
+        "dividend_yield": 3.71,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -2196,13 +2196,13 @@
     },
     {
       "stock_id": "2881",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 0,
-        "latest_yoy": -74.47574270571255,
+        "latest_yoy": -72.24819718469917,
         "trend": "未連續增加",
-        "latest_revenue": 12350757000.0,
-        "latest_revenue_month": "2026-10",
+        "latest_revenue": 14701265000.0,
+        "latest_revenue_month": "2026-11",
         "message": "營收年增率為負",
         "data_available": true
       },
@@ -2210,8 +2210,8 @@
         "score": 0,
         "trend": "整體減少",
         "latest_percent": 18.45,
-        "change_periods": -0.08000000000000185,
-        "latest_date": "2026-12-14",
+        "change_periods": -0.07000000000000028,
+        "latest_date": "2026-12-15",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
@@ -2271,7 +2271,7 @@
         },
         "macd": {
           "dif": -8.1625,
-          "dea": -6.7599,
+          "dea": -6.76,
           "histogram": -1.4026,
           "signal": "空方",
           "score": 1
@@ -2357,12 +2357,12 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "富邦金",
-        "close_price": 120.5,
-        "pe_ratio": 11.95,
-        "pb_ratio": 1.4,
-        "dividend_yield": 3.53,
+        "close_price": 117.5,
+        "pe_ratio": 11.66,
+        "pb_ratio": 1.37,
+        "dividend_yield": 3.62,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -2414,7 +2414,7 @@
     },
     {
       "stock_id": "2377",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 0,
         "latest_yoy": -6.755396232361011,
@@ -2427,9 +2427,9 @@
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 21.43,
-        "change_periods": -0.3099999999999987,
-        "latest_date": "2026-12-14",
+        "latest_percent": 21.46,
+        "change_periods": -0.28999999999999915,
+        "latest_date": "2026-12-15",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
@@ -2488,8 +2488,8 @@
           "score": 2
         },
         "macd": {
-          "dif": -6.0259,
-          "dea": -5.5559,
+          "dif": -6.0258,
+          "dea": -5.5557,
           "histogram": -0.4701,
           "signal": "空方",
           "score": 1
@@ -2575,12 +2575,12 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "微星",
-        "close_price": 116.5,
-        "pe_ratio": 8.15,
-        "pb_ratio": 1.58,
-        "dividend_yield": 3.61,
+        "close_price": 114,
+        "pe_ratio": 7.97,
+        "pb_ratio": 1.54,
+        "dividend_yield": 3.68,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
@@ -2632,7 +2632,7 @@
     },
     {
       "stock_id": "2812",
-      "analysis_date": "2026-12-15",
+      "analysis_date": "2026-12-16",
       "revenue": {
         "score": 0,
         "latest_yoy": -34.6040549559294,
@@ -2645,9 +2645,9 @@
       "foreign_holding": {
         "score": 0,
         "trend": "整體減少",
-        "latest_percent": 7.74,
-        "change_periods": -0.1200000000000001,
-        "latest_date": "2026-12-14",
+        "latest_percent": 7.73,
+        "change_periods": -0.08999999999999986,
+        "latest_date": "2026-12-15",
         "message": "最近 4 期外資持股比例整體減少",
         "data_available": true
       },
@@ -2701,7 +2701,7 @@
           "score": 2
         },
         "rsi": {
-          "value": 25.03,
+          "value": 25.04,
           "signal": "超賣",
           "score": 3
         },
@@ -2793,12 +2793,12 @@
         "message": "技術面弱勢"
       },
       "valuation": {
-        "valuation_date": "2026-12-14",
+        "valuation_date": "2026-12-15",
         "stock_name": "台中銀",
-        "close_price": 15.1,
-        "pe_ratio": 10.2,
-        "pb_ratio": 1.01,
-        "dividend_yield": 7.02,
+        "close_price": 14.75,
+        "pe_ratio": 9.97,
+        "pb_ratio": 0.99,
+        "dividend_yield": 7.19,
         "dividend_year": 114,
         "financial_period": "115/3",
         "data_available": true,
