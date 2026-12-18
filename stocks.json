@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-17 18:20:35",
-  "stock_count": 1998,
+  "update_time": "2026-12-18 18:03:49",
+  "stock_count": 2002,
   "stocks": [
     {
       "stock_id": "1101",
@@ -5997,6 +5997,12 @@
       "market": "TWSE"
     },
     {
+      "stock_id": "4565",
+      "short_name": "宏偉",
+      "company_name": "宏偉電機工業股份有限公司",
+      "market": "TPEx"
+    },
+    {
       "stock_id": "4566",
       "short_name": "時碩工業",
       "company_name": "時碩工業股份有限公司",
@@ -10521,6 +10527,12 @@
       "market": "TWSE"
     },
     {
+      "stock_id": "7801",
+      "short_name": "華芸科技",
+      "company_name": "華芸科技股份有限公司",
+      "market": "TPEx"
+    },
+    {
       "stock_id": "7803",
       "short_name": "雲象科技-創",
       "company_name": "雲象科技股份有限公司",
@@ -10665,6 +10677,12 @@
       "market": "TPEx"
     },
     {
+      "stock_id": "7872",
+      "short_name": "登豐",
+      "company_name": "登豐微電子股份有限公司",
+      "market": "TPEx"
+    },
+    {
       "stock_id": "7889",
       "short_name": "騰勢",
       "company_name": "騰勢股份有限公司",
@@ -10801,6 +10819,12 @@
       "short_name": "安國",
       "company_name": "安國國際科技股份有限公司",
       "market": "TPEx"
+    },
+    {
+      "stock_id": "8058",
+      "short_name": "耐特",
+      "company_name": "耐特科技材料股份有限公司",
+      "market": "TWSE"
     },
     {
       "stock_id": "8059",
