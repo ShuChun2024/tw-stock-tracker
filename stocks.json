@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-24 19:29:40",
-  "stock_count": 2004,
+  "update_time": "2026-12-25 19:16:36",
+  "stock_count": 2005,
   "stocks": [
     {
       "stock_id": "1101",
@@ -5260,7 +5260,7 @@
     },
     {
       "stock_id": "3708",
-      "short_name": "上緯控股",
+      "short_name": "上緯投控",
       "company_name": "上緯國際控股股份有限公司",
       "market": "TWSE"
     },
@@ -10687,6 +10687,12 @@
       "short_name": "登豐",
       "company_name": "登豐微電子股份有限公司",
       "market": "TPEx"
+    },
+    {
+      "stock_id": "7874",
+      "short_name": "禾碩康-KY",
+      "company_name": "開曼禾碩康股份有限公司",
+      "market": "TWSE"
     },
     {
       "stock_id": "7889",

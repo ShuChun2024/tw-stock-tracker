@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-25 03:29:41",
+  "update_time": "2026-12-26 03:16:37",
   "stock_count": 13,
   "complete_count": 12,
   "score_complete_count": 13,
@@ -14,7 +14,7 @@
   "stocks": [
     {
       "stock_id": "2603",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 25,
         "latest_yoy": 83.56642387402218,
@@ -232,7 +232,7 @@
     },
     {
       "stock_id": "1410",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 40,
         "latest_yoy": 77.91103789126853,
@@ -450,7 +450,7 @@
     },
     {
       "stock_id": "2330",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 25,
         "latest_yoy": 63.52851303685409,
@@ -668,7 +668,7 @@
     },
     {
       "stock_id": "6750",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 25,
         "latest_yoy": 49.32533733133433,
@@ -888,7 +888,7 @@
     },
     {
       "stock_id": "6117",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 15,
         "latest_yoy": 19.360754612369078,
@@ -1106,7 +1106,7 @@
     },
     {
       "stock_id": "2834",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 15,
         "latest_yoy": 16.409635173243807,
@@ -1324,7 +1324,7 @@
     },
     {
       "stock_id": "1101",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 8,
         "latest_yoy": 6.352390568546751,
@@ -1542,7 +1542,7 @@
     },
     {
       "stock_id": "2034",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 25,
         "latest_yoy": 63.12900366625036,
@@ -1760,7 +1760,7 @@
     },
     {
       "stock_id": "2377",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 0,
         "latest_yoy": -6.755396232361011,
@@ -1978,7 +1978,7 @@
     },
     {
       "stock_id": "1102",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 15,
         "latest_yoy": 10.539883934588223,
@@ -2196,7 +2196,7 @@
     },
     {
       "stock_id": "2881",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 0,
         "latest_yoy": -72.24819718469917,
@@ -2414,7 +2414,7 @@
     },
     {
       "stock_id": "2883",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 0,
         "latest_yoy": -69.24083610289374,
@@ -2632,7 +2632,7 @@
     },
     {
       "stock_id": "2812",
-      "analysis_date": "2026-12-25",
+      "analysis_date": "2026-12-26",
       "revenue": {
         "score": 0,
         "latest_yoy": -34.6040549559294,
