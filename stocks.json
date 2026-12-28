@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-27 18:26:45",
+  "update_time": "2026-12-28 23:19:36",
   "stock_count": 2005,
   "stocks": [
     {
@@ -9784,7 +9784,7 @@
     },
     {
       "stock_id": "6870",
-      "short_name": "騰雲",
+      "short_name": "騰雲*",
       "company_name": "騰雲科技服務股份有限公司",
       "market": "TPEx"
     },
