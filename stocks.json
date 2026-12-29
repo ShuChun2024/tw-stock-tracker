@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-28 23:19:36",
-  "stock_count": 2005,
+  "update_time": "2026-12-29 20:44:40",
+  "stock_count": 2008,
   "stocks": [
     {
       "stock_id": "1101",
@@ -9039,6 +9039,12 @@
       "market": "TWSE"
     },
     {
+      "stock_id": "6599",
+      "short_name": "普達系統",
+      "company_name": "普達系統股份有限公司",
+      "market": "TPEx"
+    },
+    {
       "stock_id": "6603",
       "short_name": "富強鑫",
       "company_name": "富強鑫精密工業股份有限公司",
@@ -10425,6 +10431,12 @@
       "market": "TWSE"
     },
     {
+      "stock_id": "7762",
+      "short_name": "吉晟生",
+      "company_name": "吉晟生技股份有限公司",
+      "market": "TPEx"
+    },
+    {
       "stock_id": "7765",
       "short_name": "中華資安",
       "company_name": "中華資安國際股份有限公司",
@@ -10693,6 +10705,12 @@
       "short_name": "禾碩康-KY",
       "company_name": "開曼禾碩康股份有限公司",
       "market": "TWSE"
+    },
+    {
+      "stock_id": "7881",
+      "short_name": "科明",
+      "company_name": "科明儀器股份有限公司",
+      "market": "TPEx"
     },
     {
       "stock_id": "7889",
