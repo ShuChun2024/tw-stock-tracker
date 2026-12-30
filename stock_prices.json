@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-30 01:54:27",
+  "update_time": "2026-12-31 01:38:19",
   "stock_count": 13,
   "failed_count": 0,
   "failed_stocks": [],
@@ -10,6 +10,13 @@
       "stock_name": "台積電",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 2175,
+          "change": 35,
+          "change_percent": 1.64
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -37,13 +44,6 @@
           "close": 2065,
           "change": -80,
           "change_percent": -3.73
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 2145,
-          "change": -50,
-          "change_percent": -2.28
         }
       ]
     },
@@ -52,6 +52,13 @@
       "stock_name": "長榮",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 269.5,
+          "change": 8.5,
+          "change_percent": 3.26
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -79,13 +86,6 @@
           "close": 256.5,
           "change": -3,
           "change_percent": -1.16
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 259.5,
-          "change": -2.5,
-          "change_percent": -0.95
         }
       ]
     },
@@ -94,6 +94,13 @@
       "stock_name": "微星",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 126.5,
+          "change": -1,
+          "change_percent": -0.78
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -121,13 +128,6 @@
           "close": 128.5,
           "change": -3.5,
           "change_percent": -2.65
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 132,
-          "change": -1,
-          "change_percent": -0.75
         }
       ]
     },
@@ -136,6 +136,13 @@
       "stock_name": "凱基金",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 29.3,
+          "change": 0.35,
+          "change_percent": 1.21
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -163,13 +170,6 @@
           "close": 28.05,
           "change": -0.35,
           "change_percent": -1.23
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 28.4,
-          "change": -0.5,
-          "change_percent": -1.73
         }
       ]
     },
@@ -178,6 +178,13 @@
       "stock_name": "台泥",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 24.15,
+          "change": -0.05,
+          "change_percent": -0.21
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -205,13 +212,6 @@
           "close": 23.45,
           "change": -0.2,
           "change_percent": -0.85
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 23.65,
-          "change": -0.3,
-          "change_percent": -1.25
         }
       ]
     },
@@ -220,6 +220,13 @@
       "stock_name": "亞泥",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 31.75,
+          "change": 0,
+          "change_percent": 0.0
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -247,13 +254,6 @@
           "close": 31.85,
           "change": -0.25,
           "change_percent": -0.78
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 32.1,
-          "change": -0.05,
-          "change_percent": -0.16
         }
       ]
     },
@@ -262,6 +262,13 @@
       "stock_name": "迎廣",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 55.2,
+          "change": -1.5,
+          "change_percent": -2.65
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -289,13 +296,6 @@
           "close": 55,
           "change": -1.5,
           "change_percent": -2.65
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 56.5,
-          "change": -0.4,
-          "change_percent": -0.7
         }
       ]
     },
@@ -304,6 +304,13 @@
       "stock_name": "允強",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 20,
+          "change": 0.1,
+          "change_percent": 0.5
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -331,13 +338,6 @@
           "close": 19.6,
           "change": -0.1,
           "change_percent": -0.51
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 19.7,
-          "change": -0.05,
-          "change_percent": -0.25
         }
       ]
     },
@@ -346,6 +346,13 @@
       "stock_name": "6750",
       "market": "ESB",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 44.49,
+          "change": -2.68,
+          "change_percent": -5.68
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -373,13 +380,6 @@
           "close": 49.76,
           "change": -0.54,
           "change_percent": -1.07
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 50.3,
-          "change": 0.07,
-          "change_percent": 0.14
         }
       ]
     },
@@ -388,6 +388,13 @@
       "stock_name": "臺企銀",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 15.45,
+          "change": 0,
+          "change_percent": 0.0
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -415,13 +422,6 @@
           "close": 15.55,
           "change": -0.15,
           "change_percent": -0.96
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 15.7,
-          "change": -0.1,
-          "change_percent": -0.63
         }
       ]
     },
@@ -430,6 +430,13 @@
       "stock_name": "南染",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 20.9,
+          "change": -0.1,
+          "change_percent": -0.48
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -457,13 +464,6 @@
           "close": 20.3,
           "change": 0.05,
           "change_percent": 0.25
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 20.25,
-          "change": -0.35,
-          "change_percent": -1.7
         }
       ]
     },
@@ -472,6 +472,13 @@
       "stock_name": "台中銀",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 15.15,
+          "change": 0.05,
+          "change_percent": 0.33
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -499,13 +506,6 @@
           "close": 15,
           "change": -0.25,
           "change_percent": -1.64
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 15.25,
-          "change": -0.05,
-          "change_percent": -0.33
         }
       ]
     },
@@ -514,6 +514,13 @@
       "stock_name": "富邦金",
       "market": "TWSE",
       "data": [
+        {
+          "date": "2026-12-30",
+          "weekday": "三",
+          "close": 128,
+          "change": 1.5,
+          "change_percent": 1.19
+        },
         {
           "date": "2026-12-29",
           "weekday": "二",
@@ -541,13 +548,6 @@
           "close": 125.5,
           "change": -2.5,
           "change_percent": -1.95
-        },
-        {
-          "date": "2026-12-22",
-          "weekday": "二",
-          "close": 128,
-          "change": -1.5,
-          "change_percent": -1.16
         }
       ]
     }
