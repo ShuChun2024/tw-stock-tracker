@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "update_time": "2026-12-30 04:44:50",
+  "update_time": "2026-12-31 04:11:46",
   "stock_count": 13,
   "stocks": {
     "2034": {
       "stock_id": "2034",
       "watchlist_active": true,
       "status": "inactive",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": null,
       "entry_signal": null,
       "exit_signal": null,
       "active_trade": null,
       "signal_history": [],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:44.186856+08:00"
+      "updated_at": "2026-12-31T04:11:40.112511+08:00"
     },
     "2834": {
       "stock_id": "2834",
       "watchlist_active": true,
       "status": "inactive",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": null,
       "entry_signal": null,
       "exit_signal": null,
@@ -38,26 +38,26 @@
         }
       ],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:47.922257+08:00"
+      "updated_at": "2026-12-31T04:11:43.466197+08:00"
     },
     "6117": {
       "stock_id": "6117",
       "watchlist_active": true,
       "status": "inactive",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": null,
       "entry_signal": null,
       "exit_signal": null,
       "active_trade": null,
       "signal_history": [],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:49.736314+08:00"
+      "updated_at": "2026-12-31T04:11:45.440256+08:00"
     },
     "2881": {
       "stock_id": "2881",
       "watchlist_active": true,
       "status": "inactive",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": null,
       "entry_signal": null,
       "exit_signal": null,
@@ -75,26 +75,26 @@
         }
       ],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:48.642454+08:00"
+      "updated_at": "2026-12-31T04:11:44.092455+08:00"
     },
     "2330": {
       "stock_id": "2330",
       "watchlist_active": true,
       "status": "inactive",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": null,
       "entry_signal": null,
       "exit_signal": null,
       "active_trade": null,
       "signal_history": [],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:44.980132+08:00"
+      "updated_at": "2026-12-31T04:11:40.781678+08:00"
     },
     "1102": {
       "stock_id": "1102",
       "watchlist_active": true,
       "status": "watching",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": {
         "date": "2026-12-23",
         "reason": "布林收斂且股價呈現盤整"
@@ -110,85 +110,85 @@
         }
       ],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:42.936640+08:00"
+      "updated_at": "2026-12-31T04:11:38.740408+08:00"
     },
     "1410": {
       "stock_id": "1410",
       "watchlist_active": true,
       "status": "inactive",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": null,
       "entry_signal": null,
       "exit_signal": null,
       "active_trade": null,
       "signal_history": [],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:43.623956+08:00"
+      "updated_at": "2026-12-31T04:11:39.518421+08:00"
     },
     "2377": {
       "stock_id": "2377",
       "watchlist_active": true,
       "status": "inactive",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": null,
       "entry_signal": null,
       "exit_signal": null,
       "active_trade": null,
       "signal_history": [],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:45.571236+08:00"
+      "updated_at": "2026-12-31T04:11:41.440977+08:00"
     },
     "2603": {
       "stock_id": "2603",
       "watchlist_active": true,
       "status": "inactive",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": null,
       "entry_signal": null,
       "exit_signal": null,
       "active_trade": null,
       "signal_history": [],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:46.187630+08:00"
+      "updated_at": "2026-12-31T04:11:42.122533+08:00"
     },
     "2812": {
       "stock_id": "2812",
       "watchlist_active": true,
       "status": "inactive",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": null,
       "entry_signal": null,
       "exit_signal": null,
       "active_trade": null,
       "signal_history": [],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:47.370569+08:00"
+      "updated_at": "2026-12-31T04:11:42.709007+08:00"
     },
     "1101": {
       "stock_id": "1101",
       "watchlist_active": true,
       "status": "inactive",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": null,
       "entry_signal": null,
       "exit_signal": null,
       "active_trade": null,
       "signal_history": [],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:42.269039+08:00"
+      "updated_at": "2026-12-31T04:11:38.036827+08:00"
     },
     "2883": {
       "stock_id": "2883",
       "watchlist_active": true,
       "status": "inactive",
-      "last_processed_date": "2026-12-29",
+      "last_processed_date": "2026-12-30",
       "watch_signal": null,
       "entry_signal": null,
       "exit_signal": null,
       "active_trade": null,
       "signal_history": [],
       "trade_history": [],
-      "updated_at": "2026-12-30T04:44:49.176929+08:00"
+      "updated_at": "2026-12-31T04:11:44.698981+08:00"
     },
     "6750": {
       "stock_id": "6750",
