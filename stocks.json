@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-31 20:30:25",
-  "stock_count": 2008,
+  "update_time": "2027-01-01 20:49:19",
+  "stock_count": 2007,
   "stocks": [
     {
       "stock_id": "1101",
@@ -9264,12 +9264,6 @@
       "stock_id": "6672",
       "short_name": "騰輝電子-KY",
       "company_name": "騰輝電子國際集團股份有限公司",
-      "market": "TWSE"
-    },
-    {
-      "stock_id": "6674",
-      "short_name": "鋐寶科技",
-      "company_name": "鋐寶科技股份有限公司",
       "market": "TWSE"
     },
     {
